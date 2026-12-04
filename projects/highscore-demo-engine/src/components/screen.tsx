@@ -40,7 +40,7 @@ const camAt = (screenId: string, keys: CamKey[], t: number, box: Box): Cam => {
   const next = ks[Math.min(i + 1, ks.length - 1)];
   const b = solve(screenId, next, box);
   // Moves take up to 1.5 s (slow, smooth pans) and finish exactly on the next key.
-  const moveDur = Math.min(1.5, Math.max(0.01, next.t - ks[i].t));
+  const moveDur = Math.min(2.0, Math.max(0.01, next.t - ks[i].t));
   const p = i === ks.length - 1 ? 0 : ramp(t, next.t - moveDur, next.t, easeInOut);
   const s = Math.exp(Math.log(a.s) + (Math.log(b.s) - Math.log(a.s)) * p);
   const cx = a.cx + (b.cx - a.cx) * p;

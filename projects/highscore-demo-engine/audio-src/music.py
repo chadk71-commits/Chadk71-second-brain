@@ -467,6 +467,26 @@ def cue_60(style):
     return s, sections, 3.6
 
 
+def cue_90(style):
+    """The 60 s plan stretched by 1.5 for the slower 90 s flagship."""
+    s = Song(90.0, style)
+    s.sec_tense(0.0, 9.0)
+    s.impact(9.0, 'big', 'D')
+    s.sec_pulse(9.0, 21.0, P_PULSE)
+    s.sec_pulse(21.0, 34.5, P_BUILD, build=True)
+    s.impact(34.5, 'big', 'Bm')
+    s.sec_climax(34.5, 52.5, P_CLIMAX, hits=((39.0, 'small'), (43.5, 'small'), (45.0, 'big'), (48.0, 'small')))
+    s.impact(52.5, 'mid', 'D')
+    s.sec_warm(52.5, 64.5, P_WARM)
+    s.impact(64.5, 'mid', 'Bm')
+    s.sec_drive(64.5, 79.5, P_DRIVE)
+    s.sec_final(79.5, 90.0)
+    s.auto = [(0, 9, -9.5, -5.0), (9, 21, -4.0, -3.5), (21, 34.5, -3.5, -1.0), (34.5, 52.5, 1.5, 2.0), (52.5, 64.5, -3.5, -3.0), (64.5, 79.5, -2.0, 0.0), (79.5, 90.1, -1.0, -1.0)]
+    sections = [(0, 'problem'), (9, 'logo reveal / pulse'), (21, 'build'), (34.5, 'arena climax'), (45, 'celebration hit'),
+                (52.5, 'warm groove'), (64.5, 'drive'), (79.5, 'finale')]
+    return s, sections, 4.2
+
+
 def cue_30(style):
     s = Song(30.0, style)
     s.sec_tense(0.0, 3.0)
@@ -497,6 +517,7 @@ def cue_15(style):
 
 
 CUES = {
+    'anthem-90': (cue_90, 'anthem', 'HighScore Anthem (90 s flagship)'),
     'anthem-60': (cue_60, 'anthem', 'HighScore Anthem (60 s flagship)'),
     'anthem-30': (cue_30, 'anthem', 'HighScore Anthem (30 s trailer)'),
     'anthem-15': (cue_15, 'anthem', 'HighScore Anthem (15 s teaser)'),

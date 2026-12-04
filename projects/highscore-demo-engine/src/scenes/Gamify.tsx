@@ -48,7 +48,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
   const arenaScreen = firstScreen('arena-overview');
   const liveScreen = firstScreen('arena-live');
   const saveRect = rectOf(saleScreen, 'save');
-  const clips = v.featured.arenaGames.filter((id) => !!sequence(id)).slice(0, Math.max(1, Math.floor((b.cele - b.games) / 1.2)));
+  const clips = v.featured.arenaGames.filter((id) => !!sequence(id)).slice(0, Math.min(2, Math.max(1, Math.floor((b.cele - b.games) / 1.2))));
   const cutLen = (b.cele - b.games) / Math.max(1, clips.length);
   const celeId = sequence(v.featured.celebration) ? v.featured.celebration : sequence('sale-celebration') ? 'sale-celebration' : '';
   const sh = shake(t, b.cele, 26, 0.6);
@@ -266,7 +266,7 @@ export const gamifySfx = (dur: number, clipCount = 5): SfxCue[] => {
     { at: b.live + 0.9 * k, id: 'pop', volume: 0.5 },
     { at: b.live + 1.2 * k, id: 'sparkle', volume: 0.5 },
   ];
-  clipCount = Math.min(clipCount, Math.max(1, Math.floor((b.cele - b.games) / 1.2)));
+  clipCount = Math.min(2, clipCount, Math.max(1, Math.floor((b.cele - b.games) / 1.2)));
   const cutLen = (b.cele - b.games) / Math.max(1, clipCount);
   for (let i = 0; i < clipCount; i += 1) cues.push({ at: b.games + i * cutLen, id: i % 2 ? 'impact-bright' : 'whoosh-short', volume: 0.6 });
   return cues;

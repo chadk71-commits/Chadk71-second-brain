@@ -26,7 +26,7 @@ const SHOTS: Shot[] = [
 ];
 
 /** Shots that exist in the capture set; each shot gets about 2 s so the viewer can read it. */
-export const measureShots = (dur = 99) => SHOTS.filter((s) => !!getScreen(s.screen)).slice(0, Math.max(1, Math.floor((dur - 0.4) / 2.0)));
+export const measureShots = (dur = 99) => SHOTS.filter((s) => !!getScreen(s.screen)).slice(0, Math.min(4, Math.max(1, Math.floor((dur - 0.4) / 2.0))));
 
 export const Measure: React.FC<SceneProps> = ({ scene }) => {
   const { t, dur, width } = useT();

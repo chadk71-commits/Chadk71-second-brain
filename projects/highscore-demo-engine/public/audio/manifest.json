@@ -1,6 +1,59 @@
 {
   "music": [
     {
+      "id": "anthem-90",
+      "title": "HighScore Anthem (90 s flagship)",
+      "durationSec": 90.0,
+      "bpm": 120,
+      "key": "D major",
+      "sections": [
+        {
+          "at": 0,
+          "label": "problem"
+        },
+        {
+          "at": 9,
+          "label": "logo reveal / pulse"
+        },
+        {
+          "at": 21,
+          "label": "build"
+        },
+        {
+          "at": 34.5,
+          "label": "arena climax"
+        },
+        {
+          "at": 45,
+          "label": "celebration hit"
+        },
+        {
+          "at": 52.5,
+          "label": "warm groove"
+        },
+        {
+          "at": 64.5,
+          "label": "drive"
+        },
+        {
+          "at": 79.5,
+          "label": "finale"
+        }
+      ],
+      "impacts": [
+        9.0,
+        34.5,
+        45.0,
+        52.5,
+        64.5,
+        79.5
+      ],
+      "file": "audio/music/anthem-90.mp3",
+      "lufs": -14.0,
+      "truePeakDb": -1.4,
+      "license": "Original, synthesized for HighScore. Free to use commercially."
+    },
+    {
       "id": "anthem-60",
       "title": "HighScore Anthem (60 s flagship)",
       "durationSec": 60.0,

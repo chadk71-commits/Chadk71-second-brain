@@ -1,0 +1,246 @@
+{
+  "id": "flagship-90",
+  "title": "HighScore — Flagship Product Trailer (90s)",
+  "purpose": "Website and direct marketing",
+  "brand": {
+    "productName": "HIGHSCORE",
+    "tagline": "THE BUSINESS OF WINNING.",
+    "statement": [
+      "Everything connected.",
+      "Everything measured.",
+      "Every win rewarded."
+    ],
+    "logoFile": "",
+    "colors": {
+      "electric": "#00D4FF",
+      "powder": "#A8E6FF",
+      "gold": "#FFD700",
+      "navy": "#0A1628",
+      "deep": "#060D18"
+    }
+  },
+  "cta": {
+    "headline": "REQUEST A PERSONAL DEMO",
+    "subline": "",
+    "url": ""
+  },
+  "affiliate": {
+    "enabled": false,
+    "partnerName": "",
+    "referralUrl": "",
+    "showQr": true,
+    "logoFile": ""
+  },
+  "audio": {
+    "music": {
+      "enabled": true,
+      "file": "audio/music/anthem-90.mp3",
+      "volume": 0.55,
+      "duckTo": 0.4
+    },
+    "narration": {
+      "enabled": true,
+      "volume": 1,
+      "lines": [
+        {
+          "id": "line-01",
+          "startSec": 0.6,
+          "file": "",
+          "durationSec": 0,
+          "text": "Too many systems. Too much information. Not enough connection."
+        },
+        {
+          "id": "line-02",
+          "startSec": 9.45,
+          "file": "",
+          "durationSec": 0,
+          "text": "Introducing HighScore. The business of winning."
+        },
+        {
+          "id": "line-03",
+          "startSec": 15.0,
+          "file": "",
+          "durationSec": 0,
+          "text": "One platform that connects your agency, your people and your performance."
+        },
+        {
+          "id": "line-04",
+          "startSec": 21.45,
+          "file": "",
+          "durationSec": 0,
+          "text": "Measure what matters. Track production, spot opportunities and build a culture of accountability."
+        },
+        {
+          "id": "line-05",
+          "startSec": 31.5,
+          "file": "",
+          "durationSec": 0,
+          "text": "But why stop there?"
+        },
+        {
+          "id": "line-06",
+          "startSec": 34.95,
+          "file": "",
+          "durationSec": 0,
+          "text": "Turn everyday work into an interactive experience. Compete in monthly games. Celebrate every win. Challenge your coworkers."
+        },
+        {
+          "id": "line-07",
+          "startSec": 52.8,
+          "file": "",
+          "durationSec": 0,
+          "text": "Earn tokens. Unlock real rewards."
+        },
+        {
+          "id": "line-08",
+          "startSec": 64.8,
+          "file": "",
+          "durationSec": 0,
+          "text": "Run the whole operation from one connected platform: service, training, team messaging and the rules that drive results."
+        },
+        {
+          "id": "line-09",
+          "startSec": 75.45,
+          "file": "",
+          "durationSec": 0,
+          "text": "Built by an insurance agency owner, for insurance agency owners."
+        },
+        {
+          "id": "line-10",
+          "startSec": 80.4,
+          "file": "",
+          "durationSec": 0,
+          "text": "Everything connected. Everything measured. Every win rewarded."
+        },
+        {
+          "id": "line-11",
+          "startSec": 85.95,
+          "file": "",
+          "durationSec": 0,
+          "text": "HighScore. Schedule your personal demo today."
+        }
+      ]
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.5
+    },
+    "captions": {
+      "enabled": true
+    }
+  },
+  "featured": {
+    "arenaGames": [
+      "game-rise",
+      "game-galactic",
+      "game-gridiron",
+      "game-monster",
+      "game-treasure"
+    ],
+    "celebration": "celebration-legendary",
+    "modules": [
+      "studio",
+      "incentives",
+      "service",
+      "academy",
+      "messaging",
+      "live",
+      "game-master",
+      "accountability"
+    ]
+  },
+  "story": {
+    "agencyName": "Summit Ridge Insurance",
+    "employee": "Pete Lawson",
+    "saleLabel": "Home + Auto bundle",
+    "salePremium": 3150,
+    "saleTokens": 24,
+    "rankFrom": 6,
+    "rankTo": 5,
+    "walletFrom": 1216,
+    "walletTo": 1240,
+    "redeemReward": "$25 gift card",
+    "redeemPrice": 250,
+    "premiumBefore": 14136,
+    "rivalName": "Rowan Hale",
+    "rivalPremium": 16990,
+    "aboveName": "Dev Marlowe",
+    "abovePremium": 20530
+  },
+  "scenes": [
+    {
+      "id": "problem",
+      "type": "problem",
+      "label": "1 · The Problem",
+      "enabled": true,
+      "durationSec": 9.0,
+      "text": [
+        "TOO MANY SYSTEMS.",
+        "NOT ENOUGH CONNECTION."
+      ]
+    },
+    {
+      "id": "one-source",
+      "type": "oneSource",
+      "label": "2 · One Source of Truth",
+      "enabled": true,
+      "durationSec": 12.0,
+      "text": [
+        "ONE PLATFORM.",
+        "ONE SOURCE OF TRUTH."
+      ]
+    },
+    {
+      "id": "measure",
+      "type": "measure",
+      "label": "3 · Measure What Matters",
+      "enabled": true,
+      "durationSec": 13.5,
+      "text": [
+        "EVERYTHING MEASURED."
+      ]
+    },
+    {
+      "id": "gamify",
+      "type": "gamify",
+      "label": "4 · Gamify the Grind",
+      "enabled": true,
+      "durationSec": 18.0,
+      "text": [
+        "REAL WORK.",
+        "REAL COMPETITION.",
+        "REAL EXCITEMENT."
+      ]
+    },
+    {
+      "id": "rewards",
+      "type": "rewards",
+      "label": "5 · Reward Real Results",
+      "enabled": true,
+      "durationSec": 12.0,
+      "text": [
+        "REAL ACHIEVEMENTS.",
+        "REAL REWARDS."
+      ]
+    },
+    {
+      "id": "operations",
+      "type": "operations",
+      "label": "6 · Intelligent Operations",
+      "enabled": true,
+      "durationSec": 15.0,
+      "text": [
+        "CONNECTED PEOPLE.",
+        "INTELLIGENT OPERATIONS."
+      ]
+    },
+    {
+      "id": "finale",
+      "type": "finale",
+      "label": "7 · Brand Finale",
+      "enabled": true,
+      "durationSec": 10.5,
+      "text": []
+    }
+  ]
+}

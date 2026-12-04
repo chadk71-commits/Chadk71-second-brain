@@ -65,7 +65,8 @@ flagship is exactly 1,800 frames = 60.0 seconds (`npm test` checks this).
 
 | Config | Length | Purpose |
 |---|---|---|
-| `flagship-60.json` | 60 s | Website and direct marketing (the finished flagship) |
+| `flagship-90.json` | 90 s | Website and direct marketing: the slower flagship with close-ups held longer |
+| `flagship-60.json` | 60 s | Website and direct marketing (same story, faster) |
 | `trailer-30.json` | 30 s | Social media and outreach |
 | `teaser-15.json` | 15 s | Generate interest |
 | `module-arena-rewards-45.json` | 45 s | Module demo: Arena and Reward Vault |
