@@ -1,0 +1,300 @@
+{
+  "music": [
+    {
+      "id": "anthem-60",
+      "title": "HighScore Anthem (60 s flagship)",
+      "durationSec": 60.0,
+      "bpm": 120,
+      "key": "D major",
+      "sections": [
+        {
+          "at": 0,
+          "label": "problem"
+        },
+        {
+          "at": 6,
+          "label": "logo reveal / pulse"
+        },
+        {
+          "at": 14,
+          "label": "build"
+        },
+        {
+          "at": 23,
+          "label": "arena climax"
+        },
+        {
+          "at": 30,
+          "label": "celebration hit"
+        },
+        {
+          "at": 35,
+          "label": "warm groove"
+        },
+        {
+          "at": 43,
+          "label": "drive"
+        },
+        {
+          "at": 53,
+          "label": "finale"
+        }
+      ],
+      "impacts": [
+        6.0,
+        23.0,
+        30.0,
+        35.0,
+        43.0,
+        53.0
+      ],
+      "file": "audio/music/anthem-60.mp3",
+      "lufs": -14.0,
+      "truePeakDb": -1.7,
+      "license": "Original, synthesized for HighScore. Free to use commercially."
+    },
+    {
+      "id": "anthem-30",
+      "title": "HighScore Anthem (30 s trailer)",
+      "durationSec": 30.0,
+      "bpm": 120,
+      "key": "D major",
+      "sections": [
+        {
+          "at": 0,
+          "label": "problem"
+        },
+        {
+          "at": 3,
+          "label": "logo reveal / pulse"
+        },
+        {
+          "at": 10,
+          "label": "arena climax"
+        },
+        {
+          "at": 15,
+          "label": "celebration hit"
+        },
+        {
+          "at": 20,
+          "label": "warm groove"
+        },
+        {
+          "at": 25,
+          "label": "finale"
+        }
+      ],
+      "impacts": [
+        3.0,
+        10.0,
+        15.0,
+        20.0,
+        25.0
+      ],
+      "file": "audio/music/anthem-30.mp3",
+      "lufs": -14.1,
+      "truePeakDb": -1.9,
+      "license": "Original, synthesized for HighScore. Free to use commercially."
+    },
+    {
+      "id": "anthem-15",
+      "title": "HighScore Anthem (15 s teaser)",
+      "durationSec": 15.0,
+      "bpm": 120,
+      "key": "D major",
+      "sections": [
+        {
+          "at": 0.5,
+          "label": "impact / climax"
+        },
+        {
+          "at": 6.5,
+          "label": "celebration hit"
+        },
+        {
+          "at": 11.5,
+          "label": "finale"
+        }
+      ],
+      "impacts": [
+        0.5,
+        6.5,
+        11.5
+      ],
+      "file": "audio/music/anthem-15.mp3",
+      "lufs": -13.9,
+      "truePeakDb": -2.8,
+      "license": "Original, synthesized for HighScore. Free to use commercially."
+    },
+    {
+      "id": "pulse-60",
+      "title": "HighScore Pulse (60 s, calmer alternative)",
+      "durationSec": 60.0,
+      "bpm": 120,
+      "key": "F major",
+      "sections": [
+        {
+          "at": 0,
+          "label": "problem"
+        },
+        {
+          "at": 6,
+          "label": "logo reveal / pulse"
+        },
+        {
+          "at": 14,
+          "label": "build"
+        },
+        {
+          "at": 23,
+          "label": "arena climax"
+        },
+        {
+          "at": 30,
+          "label": "celebration hit"
+        },
+        {
+          "at": 35,
+          "label": "warm groove"
+        },
+        {
+          "at": 43,
+          "label": "drive"
+        },
+        {
+          "at": 53,
+          "label": "finale"
+        }
+      ],
+      "impacts": [
+        6.0,
+        23.0,
+        30.0,
+        35.0,
+        43.0,
+        53.0
+      ],
+      "file": "audio/music/pulse-60.mp3",
+      "lufs": -14.1,
+      "truePeakDb": -1.4,
+      "license": "Original, synthesized for HighScore. Free to use commercially."
+    }
+  ],
+  "sfx": [
+    {
+      "id": "whoosh-short",
+      "file": "audio/sfx/whoosh-short.wav",
+      "title": "Whoosh (short)",
+      "durationSec": 0.42
+    },
+    {
+      "id": "whoosh-long",
+      "file": "audio/sfx/whoosh-long.wav",
+      "title": "Whoosh (long)",
+      "durationSec": 1.1
+    },
+    {
+      "id": "impact-deep",
+      "file": "audio/sfx/impact-deep.wav",
+      "title": "Impact (deep cinematic boom)",
+      "durationSec": 3.2
+    },
+    {
+      "id": "impact-bright",
+      "file": "audio/sfx/impact-bright.wav",
+      "title": "Impact (bright)",
+      "durationSec": 2.52
+    },
+    {
+      "id": "riser-2s",
+      "file": "audio/sfx/riser-2s.wav",
+      "title": "Riser (2 s)",
+      "durationSec": 2.0
+    },
+    {
+      "id": "glitch",
+      "file": "audio/sfx/glitch.wav",
+      "title": "Glitch stutter",
+      "durationSec": 0.35
+    },
+    {
+      "id": "tick",
+      "file": "audio/sfx/tick.wav",
+      "title": "UI tick",
+      "durationSec": 0.045
+    },
+    {
+      "id": "pop",
+      "file": "audio/sfx/pop.wav",
+      "title": "UI pop",
+      "durationSec": 0.13
+    },
+    {
+      "id": "swell-reverse",
+      "file": "audio/sfx/swell-reverse.wav",
+      "title": "Reverse swell",
+      "durationSec": 1.4
+    },
+    {
+      "id": "coin",
+      "file": "audio/sfx/coin.wav",
+      "title": "Coin",
+      "durationSec": 1.06
+    },
+    {
+      "id": "coins-burst",
+      "file": "audio/sfx/coins-burst.wav",
+      "title": "Coins burst",
+      "durationSec": 1.7
+    },
+    {
+      "id": "level-up",
+      "file": "audio/sfx/level-up.wav",
+      "title": "Level up",
+      "durationSec": 1.5
+    },
+    {
+      "id": "fanfare-win",
+      "file": "audio/sfx/fanfare-win.wav",
+      "title": "Win fanfare",
+      "durationSec": 2.6
+    },
+    {
+      "id": "crowd-cheer",
+      "file": "audio/sfx/crowd-cheer.wav",
+      "title": "Crowd cheer",
+      "durationSec": 3.0
+    },
+    {
+      "id": "sparkle",
+      "file": "audio/sfx/sparkle.wav",
+      "title": "Sparkle",
+      "durationSec": 1.3
+    },
+    {
+      "id": "notification",
+      "file": "audio/sfx/notification.wav",
+      "title": "Notification",
+      "durationSec": 0.9
+    },
+    {
+      "id": "error-buzz",
+      "file": "audio/sfx/error-buzz.wav",
+      "title": "Error buzz (soft)",
+      "durationSec": 0.34
+    },
+    {
+      "id": "stamp",
+      "file": "audio/sfx/stamp.wav",
+      "title": "Approval stamp",
+      "durationSec": 0.6
+    },
+    {
+      "id": "sub-drop",
+      "file": "audio/sfx/sub-drop.wav",
+      "title": "Sub drop",
+      "durationSec": 1.6
+    }
+  ]
+}

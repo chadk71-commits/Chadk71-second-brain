@@ -1,0 +1,163 @@
+{
+  "id": "overview-180",
+  "title": "HighScore — Product Overview (3 min) · TEMPLATE",
+  "purpose": "Educate prospective customers (template: write narration before publishing)",
+  "brand": {
+    "productName": "HIGHSCORE",
+    "tagline": "THE BUSINESS OF WINNING.",
+    "statement": [
+      "Everything connected.",
+      "Everything measured.",
+      "Every win rewarded."
+    ],
+    "logoFile": "",
+    "colors": {
+      "electric": "#00D4FF",
+      "powder": "#A8E6FF",
+      "gold": "#FFD700",
+      "navy": "#0A1628",
+      "deep": "#060D18"
+    }
+  },
+  "cta": {
+    "headline": "REQUEST A PERSONAL DEMO",
+    "subline": "",
+    "url": ""
+  },
+  "affiliate": {
+    "enabled": false,
+    "partnerName": "",
+    "referralUrl": "",
+    "showQr": true,
+    "logoFile": ""
+  },
+  "audio": {
+    "music": {
+      "enabled": true,
+      "file": "audio/music/pulse-60.mp3",
+      "volume": 0.8,
+      "duckTo": 0.42
+    },
+    "narration": {
+      "enabled": true,
+      "volume": 1,
+      "lines": []
+    },
+    "sfx": {
+      "enabled": true,
+      "volume": 0.7
+    },
+    "captions": {
+      "enabled": true
+    }
+  },
+  "featured": {
+    "arenaGames": [
+      "game-rise",
+      "game-galactic",
+      "game-gridiron",
+      "game-monster",
+      "game-treasure"
+    ],
+    "celebration": "celebration-legendary",
+    "modules": [
+      "studio",
+      "incentives",
+      "service",
+      "academy",
+      "messaging",
+      "live",
+      "game-master",
+      "accountability"
+    ]
+  },
+  "story": {
+    "agencyName": "Summit Ridge Insurance",
+    "employee": "Imogen Finch",
+    "saleLabel": "Home + Auto bundle",
+    "salePremium": 4620,
+    "saleTokens": 24,
+    "rankFrom": 2,
+    "rankTo": 1,
+    "walletFrom": 1216,
+    "walletTo": 1240,
+    "redeemReward": "$25 gift card",
+    "redeemPrice": 250
+  },
+  "scenes": [
+    {
+      "id": "problem",
+      "type": "problem",
+      "label": "1 · The Problem",
+      "enabled": true,
+      "durationSec": 12,
+      "text": [
+        "TOO MANY SYSTEMS.",
+        "NOT ENOUGH CONNECTION."
+      ]
+    },
+    {
+      "id": "one-source",
+      "type": "oneSource",
+      "label": "2 · One Source of Truth",
+      "enabled": true,
+      "durationSec": 24,
+      "text": [
+        "ONE PLATFORM.",
+        "ONE SOURCE OF TRUTH."
+      ]
+    },
+    {
+      "id": "measure",
+      "type": "measure",
+      "label": "3 · Measure What Matters",
+      "enabled": true,
+      "durationSec": 36,
+      "text": [
+        "EVERYTHING MEASURED."
+      ]
+    },
+    {
+      "id": "gamify",
+      "type": "gamify",
+      "label": "4 · Gamify the Grind",
+      "enabled": true,
+      "durationSec": 40,
+      "text": [
+        "REAL WORK.",
+        "REAL COMPETITION.",
+        "REAL EXCITEMENT."
+      ]
+    },
+    {
+      "id": "rewards",
+      "type": "rewards",
+      "label": "5 · Reward Real Results",
+      "enabled": true,
+      "durationSec": 24,
+      "text": [
+        "REAL ACHIEVEMENTS.",
+        "REAL REWARDS."
+      ]
+    },
+    {
+      "id": "operations",
+      "type": "operations",
+      "label": "6 · Intelligent Operations",
+      "enabled": true,
+      "durationSec": 32,
+      "text": [
+        "CONNECTED PEOPLE.",
+        "INTELLIGENT OPERATIONS."
+      ]
+    },
+    {
+      "id": "finale",
+      "type": "finale",
+      "label": "7 · Brand Finale",
+      "enabled": true,
+      "durationSec": 12,
+      "text": []
+    }
+  ]
+}

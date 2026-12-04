@@ -1,0 +1,680 @@
+{
+ "generatedAt": "2026-12-04T04:36:17.585Z",
+ "source": {
+  "repo": "highscore-engagement-2.0",
+  "commit": "425e5ed87f9a28b14a47f85f6801beb5ec93f3d0"
+ },
+ "viewport": {
+  "width": 1920,
+  "height": 1080,
+  "dpr": 2
+ },
+ "screens": {
+  "dashboard-leaderboard": {
+   "file": "captures/screens/dashboard-leaderboard.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Leaderboard: premium by producer",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 168,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "sales-by-policy-type": {
+   "file": "captures/screens/sales-by-policy-type.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Sales by policy type",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 168,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "sales-by-source": {
+   "file": "captures/screens/sales-by-source.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Sales by lead source",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 168,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "quoted-leads": {
+   "file": "captures/screens/quoted-leads.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Quoted leads and close rates",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    }
+   }
+  },
+  "goals": {
+   "file": "captures/screens/goals.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Goals",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 208,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "accountability": {
+   "file": "captures/screens/accountability.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Daily Accountability",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 247,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "cs-leaderboard": {
+   "file": "captures/screens/cs-leaderboard.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Customer Service leaderboard",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 362,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-overview": {
+   "file": "captures/screens/arena-overview.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Arena: boss battle and podium",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-trophies": {
+   "file": "captures/screens/arena-trophies.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Arena: achievements",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "owner-dashboard": {
+   "file": "captures/screens/owner-dashboard.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Owner's Dashboard (Studio)",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 710,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "game-master": {
+   "file": "captures/screens/game-master.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Game Master",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 710,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "game-library": {
+   "file": "captures/screens/game-library.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Game Master: game library",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 710,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "celebration-studio": {
+   "file": "captures/screens/celebration-studio.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Celebration Studio",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 710,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "academy-callscoring": {
+   "file": "captures/screens/academy-callscoring.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Academy: call scoring",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 477,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "team-calendar": {
+   "file": "captures/screens/team-calendar.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "TeamHR calendar",
+   "role": "owner",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 660,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 516,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "cs-workitems": {
+   "file": "captures/screens/cs-workitems.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Customer Service work items",
+   "role": "service",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 620,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 362,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-challenges": {
+   "file": "captures/screens/arena-challenges.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Arena: competitions",
+   "role": "producer",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 610,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-live": {
+   "file": "captures/screens/arena-live.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "HighScore Live",
+   "role": "producer",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 610,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-vault": {
+   "file": "captures/screens/arena-vault.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Reward Vault",
+   "role": "producer",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 610,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "arena-vault-rewards": {
+   "file": "captures/screens/arena-vault-rewards.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Reward Vault: rewards by department",
+   "role": "producer",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 610,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    }
+   }
+  },
+  "message-board": {
+   "file": "captures/screens/message-board.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Message Board",
+   "role": "producer",
+   "rects": {
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 638,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    }
+   }
+  }
+ },
+ "sequences": {},
+ "games": [
+  {
+   "id": "rise",
+   "title": "Rise of the Closers",
+   "month": 1,
+   "icon": "⚔️",
+   "theme": null,
+   "counts": "sale",
+   "thumb": "games/thumbs/rise.svg"
+  },
+  {
+   "id": "referral",
+   "title": "Referral Frenzy",
+   "month": 2,
+   "icon": "🤝",
+   "theme": null,
+   "counts": "referral",
+   "thumb": "games/thumbs/referral.svg"
+  },
+  {
+   "id": "madness",
+   "title": "Sales Madness",
+   "month": 3,
+   "icon": "🏀",
+   "theme": null,
+   "counts": "sale",
+   "thumb": "games/thumbs/madness.svg"
+  },
+  {
+   "id": "kart",
+   "title": "Closer Kart",
+   "month": 4,
+   "icon": "🏎️",
+   "theme": null,
+   "counts": "sale",
+   "thumb": "games/thumbs/kart.svg"
+  },
+  {
+   "id": "galactic",
+   "title": "Galactic Sales",
+   "month": 5,
+   "icon": "🚀",
+   "theme": null,
+   "counts": "bundle",
+   "thumb": "games/thumbs/galactic.svg"
+  },
+  {
+   "id": "slam",
+   "title": "Summer Slam",
+   "month": 6,
+   "icon": "🤼",
+   "theme": null,
+   "counts": "sale",
+   "thumb": "games/thumbs/slam.svg"
+  },
+  {
+   "id": "heroes",
+   "title": "Agency Heroes",
+   "month": 7,
+   "icon": "🦸",
+   "theme": null,
+   "counts": "service",
+   "thumb": "games/thumbs/heroes.svg"
+  },
+  {
+   "id": "clash",
+   "title": "Clash of the Closers",
+   "month": 8,
+   "icon": "🏰",
+   "theme": null,
+   "counts": "bundle",
+   "thumb": "games/thumbs/clash.svg"
+  },
+  {
+   "id": "gridiron",
+   "title": "Gridiron Challenge",
+   "month": 9,
+   "icon": "🏈",
+   "theme": null,
+   "counts": "sale",
+   "thumb": "games/thumbs/gridiron.svg"
+  },
+  {
+   "id": "monster",
+   "title": "Monster Mash",
+   "month": 10,
+   "icon": "👻",
+   "theme": null,
+   "counts": "winback",
+   "thumb": "games/thumbs/monster.svg"
+  },
+  {
+   "id": "treasure",
+   "title": "Treasure Hunters",
+   "month": 11,
+   "icon": "🏴‍☠️",
+   "theme": null,
+   "counts": "referral",
+   "thumb": "games/thumbs/treasure.svg"
+  },
+  {
+   "id": "santa",
+   "title": "Santa’s Sales Workshop",
+   "month": 12,
+   "icon": "🎅",
+   "theme": null,
+   "counts": "review",
+   "thumb": "games/thumbs/santa.svg"
+  }
+ ]
+}
