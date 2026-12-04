@@ -38,24 +38,29 @@ const gameClip = ([id, title]) => ({
 });
 
 export const CLIPS = [
-  { id: 'sale-celebration', title: 'A sale is saved and the celebration plays', role: 'producer', dpr: 2,
+  { id: 'sale-celebration', title: 'A sale is saved and the celebration plays', role: 'producer', dpr: 1,
     run: async (page, h) => {
       await h.fillSale(page);
-      await h.scrollTo(page, '#rt-add-sale-panel', 150);
-      const vt = await h.startVirtualTime();
-      return { vt, frames: 210, onFrame: async (i) => {
-        if (i === 12) await page.evaluate(() => { const b = document.querySelector('#addForm button[type=submit]'); b.scrollIntoView({ block: 'center' }); });
-        if (i === 24) await page.evaluate(() => document.querySelector('#addForm button[type=submit]').click());
-      } };
+      await page.evaluate(() => { const b = document.querySelector('#addForm button.pri'); window.scrollTo(0, window.scrollY + b.getBoundingClientRect().bottom - 560); });
+      await h.settle(page, 400);
+      const vt = await h.startSlowMotion(0.12);
+      return { vt, frames: 210, onFrame: async (i) => { if (i === 20) await vt.run("document.querySelector('#addForm button.pri').click()"); } };
     } },
-  { id: 'celebration-legendary', title: 'Legendary Protection cinematic (Celebration Studio preview)', role: 'owner', dpr: 2,
+  { id: 'celebration-legendary', title: 'Legendary Protection cinematic (Celebration Studio preview)', role: 'owner', dpr: 1,
+    css: '.ehc-bar{display:none!important}', // the player controls (sound, replay, skip) are left out of the clip
     run: async (page, h) => {
       await h.nav(page, "Owner's Dashboard");
       await h.clickText(page, 'Game Master', { scope: 'main' }); await h.settle(page, 1200);
-      const vt = await h.startVirtualTime();
-      return { vt, frames: 300, onFrame: async (i) => { if (i === 6) await page.evaluate(() => { const b = [...document.querySelectorAll('button')].find((x) => /Preview/.test(x.textContent) && x.offsetParent && x.closest('.rt-own-gamemaster, main') && /▶/.test(x.textContent)); if (b) b.click(); }); } };
+      const b = page.locator('button', { hasText: '▶' }).locator('visible=true').first();
+      await b.scrollIntoViewIfNeeded();
+      // The clock is taken over first, so the cinematic starts at its own time zero; its art still loads in real time.
+      const vt = await h.startSteppedClock();
+      await b.evaluate((x) => x.click());
+      for (let i = 0; i < 200 && !(await page.locator('.ehc-overlay.ehc-on').count()); i += 1) { await vt.advance(1000 / 30); await page.waitForTimeout(50); }
+      for (let i = 0; i < 12; i += 1) await vt.advance(1000 / 30); // the overlay's 0.35 s fade-in
+      return { vt, frames: 258 }; // 9 s cinematic less its fade-in; ends on its own fade-out
     } },
-  { id: 'office-tv', title: 'Office TV: this month’s game on the big screen', role: 'owner', dpr: 2,
+  { id: 'office-tv', title: 'Office TV: this month’s game on the big screen', role: 'owner', dpr: 1,
     run: async (page, h) => {
       await h.nav(page, 'Arena');
       await h.clickText(page, 'Office TV'); await h.settle(page, 2500);

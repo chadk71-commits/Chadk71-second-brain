@@ -10,7 +10,7 @@ import { execSync } from 'node:child_process';
 import * as h from './lib/harness.mjs';
 import { SHOTS, DEMO_SALE } from './shots.mjs';
 import { CLIPS } from './clips.mjs';
-import { startVirtualTime, record } from './lib/motion.mjs';
+import { startVirtualTime, startSlowMotion, startSteppedClock, record } from './lib/motion.mjs';
 
 const args = process.argv.slice(2);
 const flag = (f) => args.includes(f);
@@ -46,7 +46,7 @@ async function stills() {
         const file = path.join(OUT, 'screens', `${s.id}.jpg`);
         await app.page.screenshot({ path: file, type: 'jpeg', quality: 90 });
         const rects = await h.rects(app.page, s.rects || {});
-        manifest.screens[s.id] = { file: `captures/screens/${s.id}.jpg`, width: h.VIEWPORT.width * 2, height: h.VIEWPORT.height * 2, title: s.title, role: s.role, rects };
+        manifest.screens[s.id] = { file: `captures/screens/${s.id}.jpg`, width: h.VIEWPORT.width * 2, height: h.VIEWPORT.height * 2, title: s.title, rects };
         // class map for choosing highlight selectors (debug only, git-ignored)
         const dump = await app.page.evaluate(() => { const o = {}; for (const e of document.querySelectorAll('main *, body > div *')) { if (!e.offsetParent) continue; const r = e.getBoundingClientRect(); if (r.width < 60 || r.height < 24 || r.bottom < 0 || r.top > innerHeight) continue; for (const c of e.classList) { o[c] = o[c] || { n: 0, r: [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)], t: (e.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 40) }; o[c].n += 1; } } return o; });
         fs.writeFileSync(path.join(DEBUG, `${s.id}.json`), JSON.stringify(dump));
@@ -65,12 +65,12 @@ async function clips() {
     const t = Date.now();
     const app = await h.openApp({ role: c.role || 'owner', dpr: c.dpr || 1, css: c.css || '', viewport: c.viewport });
     try {
-      const ctx = { ...helpers, startVirtualTime: () => startVirtualTime(app.page) };
+      const ctx = { ...helpers, startVirtualTime: () => startVirtualTime(app.page), startSlowMotion: (rate) => startSlowMotion(app.page, rate), startSteppedClock: () => startSteppedClock(app.page) };
       const plan = await c.run(app.page, ctx); // -> { vt, frames, clip?, onFrame? }
       const file = path.join(OUT, 'seq', `${c.id}.mp4`);
       const info = await record(app.page, plan.vt, { file, frames: plan.frames, clip: plan.clip || null, onFrame: plan.onFrame || null });
       await plan.vt.stop();
-      manifest.sequences[c.id] = { file: `captures/seq/${c.id}.mp4`, width: info.width, height: info.height, fps: info.fps, frames: info.frames, title: c.title, ...(plan.clip ? { crop: plan.clip, content: info.content } : {}), ...(c.meta || {}) };
+      manifest.sequences[c.id] = { file: `captures/seq/${c.id}.mp4`, width: info.width, height: info.height, fps: info.fps, frames: info.frames, title: c.title, ...(plan.clip ? { content: info.content } : {}) };
       console.log(`clip ${c.id} ${info.frames} frames (${Math.round((Date.now() - t) / 1000)} s)`);
     } catch (e) { problems.push(`${c.id}: ${String(e).split('\n')[0]}`); console.log(`clip ${c.id} FAILED: ${String(e).split('\n').slice(0, 3).join(' ')}`); }
     if (app.errors.length) problems.push(`${c.id}: console errors: ${[...new Set(app.errors)].slice(0, 3).join(' | ')}`);
@@ -97,16 +97,19 @@ async function gameList() {
   const list = await app.page.evaluate(async () => {
     const base = window.EASYHUB_GAMES_BASE;
     const lib = window.EasyHubGames || await import(`${base}easyhub-games.js`);
-    return (lib.GAMES || []).map((g) => ({ id: g.id, title: g.name, month: g.month || null, icon: g.icon || null, theme: g.description || g.blurb || g.tagline || null, counts: g.metric || g.counts || null, candidate: g.candidate === true }));
+    return (lib.GAMES || []).map((g) => ({ id: g.id, title: g.name, month: g.month || null, icon: g.icon || null, theme: g.mechanic || g.description || null, approved: !g.stage || g.stage === 'approved' }));
   });
   await app.browser.close();
-  return list.filter((g) => !g.candidate && !CANDIDATES.has(g.id)).map(({ candidate, ...g }) => ({ ...g, thumb: `games/thumbs/${g.id}.svg` }));
+  return list.filter((g) => g.approved && !CANDIDATES.has(g.id)).map((g) => ({ id: g.id, title: g.title, month: g.month, theme: g.theme, thumb: `games/thumbs/${g.id}.svg` }));
 }
 
 if (doStills) await stills();
 if (doClips) await clips();
 assets();
 manifest.games = await gameList().catch((e) => { problems.push(`games: ${e.message}`); return manifest.games || []; });
+// Only what is on disk and still defined is listed.
+for (const [k, v] of Object.entries(manifest.screens)) { if (!SHOTS.some((x) => x.id === k) || !fs.existsSync(path.join(PUBLIC, v.file))) delete manifest.screens[k]; else delete v.role; }
+for (const [k, v] of Object.entries(manifest.sequences)) { if (!CLIPS.some((x) => x.id === k) || !fs.existsSync(path.join(PUBLIC, v.file))) delete manifest.sequences[k]; else { delete v.crop; delete v.game; } }
 let commit = 'unknown';
 try { commit = execSync('git rev-parse HEAD', { cwd: h.REPO }).toString().trim(); } catch (e) { /* not a git checkout */ }
 const ordered = { generatedAt: new Date().toISOString(), source: { repo: 'highscore-engagement-2.0', commit }, viewport: { ...h.VIEWPORT, dpr: 2 }, screens: manifest.screens, sequences: manifest.sequences, games: manifest.games };

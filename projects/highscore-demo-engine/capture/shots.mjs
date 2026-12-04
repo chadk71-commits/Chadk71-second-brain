@@ -36,7 +36,7 @@ export const SHOTS = [
   { id: 'sales-by-source', role: 'owner', title: 'Sales by lead source',
     go: async (page, h) => { await h.nav(page, 'Dashboard'); await h.clickText(page, 'by Source'); await h.settle(page); }, top: '.rt-bd-tabs', rects: { ...CHROME, chart: '.rt-bd-card', reportTabs: '.rt-bd-tabs' } },
   { id: 'quoted-leads', role: 'owner', title: 'Quoted leads and close rates',
-    go: async (page, h) => { await h.nav(page, 'Dashboard'); await h.clickText(page, 'Quoted Leads'); await h.settle(page); }, rects: { ...CHROME, ...many('kpi', '.rt-kpi', 4), closeRates: '.rt-card' } },
+    go: async (page, h) => { await h.nav(page, 'Dashboard'); await h.clickText(page, 'Quoted Leads'); await h.settle(page); }, rects: { ...CHROME, ...many('kpi', '.tiles .tile', 4), closeRates: '.rt-cr', rankings: '.rt-cr ~ *' } },
   { id: 'goals', role: 'owner', title: 'Goals',
     go: async (page, h) => { await h.nav(page, 'Goals'); const sel = page.locator('main select').locator('visible=true').first(); await sel.selectOption({ label: 'Pete Lawson' }).catch(() => {}); await h.settle(page, 800); }, rects: { ...CHROME, kpis: '.rt-kpis', ...many('kpi', '.rt-kpi', 3), minimum: '.rt-pg-min-card', ...many('minTile', '.rt-pg-min-tile', 3), goals: '.rt-pg-goals' } },
   { id: 'goals-progress', role: 'owner', title: 'Goals: a producer against their goals',
@@ -63,8 +63,20 @@ export const SHOTS = [
   { id: 'academy-callscoring', role: 'owner', title: 'Academy: call scoring', go: async (page, h) => { await h.nav(page, 'Academy'); }, rects: { ...CHROME } },
   { id: 'message-board', role: 'producer', banners: true, title: 'Message Board', go: async (page, h) => { await page.evaluate(() => document.querySelector('#nav button[data-v="chat"]').click()); await h.settle(page, 900); }, rects: { ...CHROME } },
   { id: 'team-calendar', role: 'owner', title: 'TeamHR calendar', go: async (page, h) => { await h.nav(page, 'TeamHR'); await h.clickText(page, 'Calendar', { scope: 'main' }); await h.settle(page); }, rects: { ...CHROME } },
-  { id: 'sale-form', role: 'producer', title: 'Add a sale', go: async (page, h) => { await h.fillSale(page); }, top: '#rt-add-sale-panel', rects: { ...CHROME, form: '#addForm', save: '#addForm button[type=submit]', customer: '#addForm [name=customer_first]', premium: '#addForm [name=premium]', policyType: '#addForm [name=policy_type]' } },
+  { id: 'sale-form', role: 'producer', title: 'Add a sale', go: async (page, h) => { await h.fillSale(page); }, top: '#rt-add-sale-panel', rects: { ...CHROME, form: '#addForm', save: '#addForm button.pri', customer: '#addForm [name=customer_first]', premium: '#addForm [name=premium]', policyType: '#addForm [name=policy_type]' } },
+  // Before and after the invented sale below is saved: Pete Lawson's bar grows and he moves up a place.
+  // leaderboard-after changes the data, so these two stay last among the producer screens.
+  { id: 'leaderboard-before', role: 'producer', title: 'Leaderboard before the new sale',
+    go: async (page, h) => { await h.nav(page, 'Dashboard'); await h.clickText(page, 'Leaderboard', { scope: '.rt-lb-tabs' }); await h.settle(page); }, top: '.rt-lb-tabs', rects: { ...CHROME, ...DASH } },
+  { id: 'leaderboard-after', role: 'producer', title: 'Leaderboard after the new sale',
+    go: async (page, h) => {
+      await h.fillSale(page);
+      await page.evaluate(() => document.querySelector('#addForm button.pri').click());
+      await page.waitForTimeout(9000); // the celebration plays out
+      await page.keyboard.press('Escape').catch(() => {});
+      await h.nav(page, 'Dashboard'); await h.clickText(page, 'Leaderboard', { scope: '.rt-lb-tabs' }); await h.settle(page, 1200);
+    }, top: '.rt-lb-tabs', rects: { ...CHROME, ...DASH } },
 ];
 
 // The invented sale typed into "Add a sale" for the sale-form still and the celebration clip.
-export const DEMO_SALE = { customer_first: 'Jordan', customer_last: 'Avery', state: 'TX', zip: '75001', policy_number: 'HS-204815', policy_type: 'Home', items: '2', premium: '3150', points: '52', source_text: 'Referral', reason: 'New household', bundle_choice: 'bundled', onboarding_note: 'Bundled home and auto. Welcome call Friday morning.' };
+export const DEMO_SALE = { customer_first: 'Jordan', customer_last: 'Avery', state: 'TX', zip: '75001', policy_number: 'HS-204815', policy_type: 'Home', items: '2', premium: '3150', points: '52', source_text: 'Customer Referral', reason: 'New household', bundle_choice: 'bundled', onboarding_note: 'Bundled home and auto. Welcome call Friday morning.' };

@@ -192,6 +192,14 @@ export async function openApp(o = {}) {
     if (!file.startsWith(PREVIEW) || !fs.existsSync(file) || fs.statSync(file).isDirectory()) return route.fulfill({ status: 404, body: 'not found' });
     return route.fulfill({ status: 200, contentType: TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream', body: fs.readFileSync(file) });
   });
+  // Animation frames go through a switch, so a stepped capture clock (lib/motion.mjs) can take them over even for
+  // code that kept its own reference to requestAnimationFrame at start-up. Until then it is the browser's own.
+  await page.addInitScript(() => {
+    const raf = window.requestAnimationFrame.bind(window); const caf = window.cancelAnimationFrame.bind(window);
+    window.__capNativeRaf = raf;
+    window.requestAnimationFrame = (cb) => (window.__capRaf ? window.__capRaf(cb) : raf(cb));
+    window.cancelAnimationFrame = (h) => (window.__capCaf ? window.__capCaf(h) : caf(h));
+  });
   await page.addInitScript(initScript, {
     rename: Object.entries(RENAME), seedFirst: SEED_FIRST, lastNames: LAST_NAMES, textFixes: TEXT_FIXES, agency: AGENCY, css: o.css || '', seedPatch: `${SEED_PATCH}\n${o.seedPatch || ''}`,
     seed: TOKENS.SEED, wallets: TOKENS.WALLETS, poolTotals: TOKENS.POOL_TOTALS, budgetReport: TOKENS.BUDGET_REPORT, feed: FEED,
@@ -267,10 +275,13 @@ export async function fillSale(page, sale) {
   }
   // Policy type and lead source are pick-lists in front of hidden text fields.
   for (const label of [sale.policy_type, sale.source_text]) {
-    for (const sel of await form.locator('select').locator('visible=true').all()) {
-      const has = await sel.evaluate((e, l) => [...e.options].some((o) => o.text.trim() === l), label);
-      if (has) { await sel.selectOption({ label }, { timeout: 1500 }).catch(() => {}); break; }
-    }
+    await form.evaluate((f, l) => {
+      for (const e of f.querySelectorAll('select')) {
+        if (!e.offsetParent) continue;
+        const o = [...e.options].find((x) => x.text.trim() === l) || [...e.options].find((x) => x.value && x.text.toLowerCase().includes(l.toLowerCase()));
+        if (o) { e.value = o.value; e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true })); break; }
+      }
+    }, label);
   }
   await page.evaluate(() => document.activeElement && document.activeElement.blur());
   await settle(page, 400);

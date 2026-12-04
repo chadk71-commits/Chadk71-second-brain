@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:44:09.554Z",
+ "generatedAt": "2026-12-04T05:56:10.882Z",
  "source": {
   "repo": "highscore-engagement-2.0",
   "commit": "425e5ed87f9a28b14a47f85f6801beb5ec93f3d0"
@@ -315,7 +315,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2313,7 +2313,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 610,
+     "x": 614,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2323,6 +2323,12 @@
      "y": 173,
      "w": 1592,
      "h": 754
+    },
+    "save": {
+     "x": 275,
+     "y": 886,
+     "w": 99,
+     "h": 41
     },
     "customer": {
      "x": 275,
@@ -2400,9 +2406,397 @@
      "h": 459
     }
    }
+  },
+  "leaderboard-before": {
+   "file": "captures/screens/leaderboard-before.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Leaderboard before the new sale",
+   "role": "producer",
+   "rects": {
+    "topbar": {
+     "x": 230,
+     "y": 0,
+     "w": 1690,
+     "h": 64
+    },
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 614,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 168,
+     "w": 180,
+     "h": 40
+    },
+    "tiles": {
+     "x": 254,
+     "y": 161,
+     "w": 1642,
+     "h": 138
+    },
+    "kpiPremium": {
+     "x": 254,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiPolicies": {
+     "x": 668,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiItems": {
+     "x": 1082,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiPoints": {
+     "x": 1496,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "tabs": {
+     "x": 254,
+     "y": 100,
+     "w": 488,
+     "h": 43
+    },
+    "range": {
+     "x": 1277,
+     "y": 101,
+     "w": 619,
+     "h": 42
+    },
+    "reportTabs": {
+     "x": 254,
+     "y": 315,
+     "w": 1642,
+     "h": 45
+    },
+    "chart": {
+     "x": 254,
+     "y": 424,
+     "w": 1642,
+     "h": 392
+    },
+    "bar1": {
+     "x": 400,
+     "y": 542,
+     "w": 66,
+     "h": 167
+    },
+    "bar2": {
+     "x": 622,
+     "y": 565,
+     "w": 66,
+     "h": 144
+    },
+    "bar3": {
+     "x": 844,
+     "y": 585,
+     "w": 66,
+     "h": 124
+    },
+    "bar4": {
+     "x": 1066,
+     "y": 597,
+     "w": 66,
+     "h": 112
+    },
+    "bar5": {
+     "x": 1288,
+     "y": 616,
+     "w": 66,
+     "h": 93
+    },
+    "bar6": {
+     "x": 1510,
+     "y": 632,
+     "w": 66,
+     "h": 77
+    },
+    "bar7": {
+     "x": 1732,
+     "y": 680,
+     "w": 66,
+     "h": 29
+    },
+    "who1": {
+     "x": 322,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who2": {
+     "x": 544,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who3": {
+     "x": 766,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who4": {
+     "x": 988,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who5": {
+     "x": 1210,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who6": {
+     "x": 1432,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who7": {
+     "x": 1654,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    }
+   }
+  },
+  "leaderboard-after": {
+   "file": "captures/screens/leaderboard-after.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Leaderboard after the new sale",
+   "role": "producer",
+   "rects": {
+    "topbar": {
+     "x": 230,
+     "y": 0,
+     "w": 1690,
+     "h": 64
+    },
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 614,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 168,
+     "w": 180,
+     "h": 40
+    },
+    "tiles": {
+     "x": 254,
+     "y": 161,
+     "w": 1642,
+     "h": 138
+    },
+    "kpiPremium": {
+     "x": 254,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiPolicies": {
+     "x": 668,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiItems": {
+     "x": 1082,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "kpiPoints": {
+     "x": 1496,
+     "y": 161,
+     "w": 400,
+     "h": 138
+    },
+    "tabs": {
+     "x": 254,
+     "y": 100,
+     "w": 488,
+     "h": 43
+    },
+    "range": {
+     "x": 1277,
+     "y": 101,
+     "w": 619,
+     "h": 42
+    },
+    "reportTabs": {
+     "x": 254,
+     "y": 315,
+     "w": 1642,
+     "h": 45
+    },
+    "chart": {
+     "x": 254,
+     "y": 424,
+     "w": 1642,
+     "h": 392
+    },
+    "bar1": {
+     "x": 400,
+     "y": 542,
+     "w": 66,
+     "h": 167
+    },
+    "bar2": {
+     "x": 622,
+     "y": 565,
+     "w": 66,
+     "h": 144
+    },
+    "bar3": {
+     "x": 844,
+     "y": 585,
+     "w": 66,
+     "h": 124
+    },
+    "bar4": {
+     "x": 1066,
+     "y": 597,
+     "w": 66,
+     "h": 112
+    },
+    "bar5": {
+     "x": 1288,
+     "y": 614,
+     "w": 66,
+     "h": 95
+    },
+    "bar6": {
+     "x": 1510,
+     "y": 616,
+     "w": 66,
+     "h": 93
+    },
+    "bar7": {
+     "x": 1732,
+     "y": 680,
+     "w": 66,
+     "h": 29
+    },
+    "who1": {
+     "x": 322,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who2": {
+     "x": 544,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who3": {
+     "x": 766,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who4": {
+     "x": 988,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who5": {
+     "x": 1210,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who6": {
+     "x": 1432,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    },
+    "who7": {
+     "x": 1654,
+     "y": 718,
+     "w": 222,
+     "h": 80
+    }
+   }
   }
  },
- "sequences": {},
+ "sequences": {
+  "celebration-legendary": {
+   "file": "captures/seq/celebration-legendary.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 300,
+   "title": "Legendary Protection cinematic (Celebration Studio preview)"
+  },
+  "office-tv": {
+   "file": "captures/seq/office-tv.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 240,
+   "title": "Office TV: this month’s game on the big screen"
+  },
+  "game-rise": {
+   "file": "captures/seq/game-rise.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Rise of the Closers",
+   "crop": {
+    "x": 480,
+    "y": 366,
+    "width": 960,
+    "height": 466
+   },
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   },
+   "game": "rise"
+  },
+  "sale-celebration": {
+   "file": "captures/seq/sale-celebration.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 210,
+   "title": "A sale is saved and the celebration plays"
+  }
+ },
  "games": [
   {
    "id": "rise",
