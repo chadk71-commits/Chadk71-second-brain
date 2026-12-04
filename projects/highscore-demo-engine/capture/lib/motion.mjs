@@ -35,5 +35,8 @@ export async function record(page, vt, { file, frames, fps = 30, clip = null, wi
   }
   ff.stdin.end();
   await done;
-  return { frames, fps, width, height };
+  // Where the captured region sits inside the padded output frame.
+  let content = { x: 0, y: 0, w: width, h: height };
+  if (clip) { const k = Math.min(width / clip.width, height / clip.height); const w = Math.round(clip.width * k); const hh = Math.round(clip.height * k); content = { x: Math.round((width - w) / 2), y: Math.round((height - hh) / 2), w, h: hh }; }
+  return { frames, fps, width, height, content };
 }

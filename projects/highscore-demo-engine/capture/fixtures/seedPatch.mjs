@@ -13,7 +13,7 @@ export const SEED_PATCH = String.raw`
     var last = ['Abbott', 'Brennan', 'Castillo', 'Dawson', 'Engel', 'Foster', 'Garrison', 'Hollis', 'Ibarra', 'Jensen', 'Keller', 'Lindqvist'];
     var sources = ['Website', 'Referral', 'Live Transfer', 'Google', 'Walk-in', 'Referral', 'Website'];
     var types = ['Auto-Standard', 'Home', 'Auto-Standard', 'Renters', 'Home', 'Umbrella'];
-    var statuses = ['Sold', 'Quoted', 'Sold', 'Attempted', 'Quoted', 'Sold', 'Uncontacted', 'Quoted', 'Sold', 'Quoted'];
+    var statuses = ['Sold', 'Quoted', 'Quoted', 'Attempted', 'Quoted', 'Sold', 'Uncontacted', 'Quoted', 'Sold', 'Quoted'];
     var month = String(base.received_date).slice(0, 8);
     var today = Number(String(new Date().toISOString()).slice(8, 10)) || 28;
     for (var i = 0; i < 54; i += 1) {

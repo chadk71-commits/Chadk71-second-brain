@@ -155,6 +155,7 @@ function initScript(cfg) {
   const start = () => {
     const css = document.createElement('style');
     css.textContent = `#dev-harness-banner,#preview-db-status{display:none!important}
+      body[data-cap-nobanner] .rt-announce{display:none!important}
       body #nav [data-eh-workspace][data-cap]{font-size:19px!important;letter-spacing:-.5px!important;white-space:nowrap}
       body #nav [data-eh-workspace][data-cap] span{font-size:15px!important}
       *{caret-color:transparent!important} ::-webkit-scrollbar{width:0!important;height:0!important}
@@ -250,18 +251,27 @@ export async function scrollToText(page, spec, offset = 96) {
 
 // Opens "Add a sale" and types the invented demo sale (no save).
 export async function fillSale(page, sale) {
-  await page.evaluate(() => document.querySelector('#nav button[data-v="add"]').click());
+  // The form lives on Dashboard > Sales, behind the "+ Add a sale" button.
+  await nav(page, 'Dashboard');
+  await clickText(page, 'Sales', { scope: '.rt-lb-tabs' });
+  await settle(page, 500);
+  if (!(await page.locator('#rt-add-sale-panel').isVisible().catch(() => false))) await clickText(page, '+ Add a sale');
   await settle(page, 700);
   const form = page.locator('form:has(input[name=policy_number])').first();
   for (const [k, v] of Object.entries(sale)) {
     const f = form.locator(`[name=${k}]`).locator('visible=true').first();
     if (!(await f.count())) continue;
     const tag = await f.evaluate((e) => e.tagName);
-    if (tag === 'SELECT') await f.selectOption(v).catch(() => {});
+    if (tag === 'SELECT') await f.selectOption(v, { timeout: 1500 }).catch(() => {});
     else { await f.fill(String(v), { timeout: 2000 }).catch(() => {}); await f.dispatchEvent('change').catch(() => {}); }
   }
-  const src = form.locator('select.rt-sf-source').first();
-  if (await src.count()) await src.selectOption({ label: sale.source_text }).catch(async () => { await src.selectOption({ index: 1 }).catch(() => {}); });
+  // Policy type and lead source are pick-lists in front of hidden text fields.
+  for (const label of [sale.policy_type, sale.source_text]) {
+    for (const sel of await form.locator('select').locator('visible=true').all()) {
+      const has = await sel.evaluate((e, l) => [...e.options].some((o) => o.text.trim() === l), label);
+      if (has) { await sel.selectOption({ label }, { timeout: 1500 }).catch(() => {}); break; }
+    }
+  }
   await page.evaluate(() => document.activeElement && document.activeElement.blur());
   await settle(page, 400);
   return form;

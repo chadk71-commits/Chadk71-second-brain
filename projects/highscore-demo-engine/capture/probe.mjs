@@ -2,7 +2,7 @@
 //   node capture/probe.mjs <role> "Arena>Rewards" [out.png] [--full] [--eval "js"]
 import { openApp, clickText, settle } from './lib/harness.mjs';
 const [role = 'owner', steps = '', out = '/tmp/probe.png', ...rest] = process.argv.slice(2);
-const { browser, page, errors } = await openApp({ role, dpr: 1 });
+const { browser, page, errors } = await openApp({ role, dpr: 1, css: process.env.CAP_CSS || '' });
 for (const s of steps.split('>').filter(Boolean)) {
   try {
     if (s.startsWith('css:')) await page.locator(s.slice(4)).first().click({ timeout: 4000 });

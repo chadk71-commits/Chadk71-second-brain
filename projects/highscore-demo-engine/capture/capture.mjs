@@ -39,6 +39,7 @@ async function stills() {
       try {
         await app.page.keyboard.press('Escape').catch(() => {});
         await app.page.evaluate(() => window.scrollTo(0, 0));
+        await app.page.evaluate((keep) => { if (keep) document.body.removeAttribute('data-cap-nobanner'); else document.body.setAttribute('data-cap-nobanner', '1'); }, s.banners === true);
         await s.go(app.page, helpers);
         if (s.top) { if (s.top.startsWith('AUTO:')) await h.scrollToText(app.page, s.top.slice(5)); else await h.scrollTo(app.page, s.top); }
         await h.settle(app.page, 500);
@@ -69,7 +70,7 @@ async function clips() {
       const file = path.join(OUT, 'seq', `${c.id}.mp4`);
       const info = await record(app.page, plan.vt, { file, frames: plan.frames, clip: plan.clip || null, onFrame: plan.onFrame || null });
       await plan.vt.stop();
-      manifest.sequences[c.id] = { file: `captures/seq/${c.id}.mp4`, width: info.width, height: info.height, fps: info.fps, frames: info.frames, title: c.title, ...(plan.clip ? { crop: plan.clip } : {}), ...(c.meta || {}) };
+      manifest.sequences[c.id] = { file: `captures/seq/${c.id}.mp4`, width: info.width, height: info.height, fps: info.fps, frames: info.frames, title: c.title, ...(plan.clip ? { crop: plan.clip, content: info.content } : {}), ...(c.meta || {}) };
       console.log(`clip ${c.id} ${info.frames} frames (${Math.round((Date.now() - t) / 1000)} s)`);
     } catch (e) { problems.push(`${c.id}: ${String(e).split('\n')[0]}`); console.log(`clip ${c.id} FAILED: ${String(e).split('\n').slice(0, 3).join(' ')}`); }
     if (app.errors.length) problems.push(`${c.id}: console errors: ${[...new Set(app.errors)].slice(0, 3).join(' | ')}`);

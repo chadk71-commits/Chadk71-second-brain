@@ -152,7 +152,7 @@ export const App: React.FC = () => {
     const onFrame = (e: { detail: { frame: number } }) => setFrame(e.detail.frame);
     p.addEventListener('frameupdate', onFrame);
     return () => p.removeEventListener('frameupdate', onFrame);
-  }, [live?.id, format]);
+  }, [live?.id, format, sceneId, !!live]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const playScene = (id: string | null) => {
     setSceneId(id);
@@ -193,7 +193,7 @@ export const App: React.FC = () => {
   const isFlagship = /flagship|affiliate/.test(config.id) || Math.abs(total - 60) < 3;
   const F = FORMATS[format];
   const seqIds = Object.keys(assets.captures.sequences ?? {});
-  const gameOptions = Array.from(new Set([...seqIds.filter((s) => s.startsWith('game-')), ...(assets.captures.games ?? []).map((g) => (g.id.startsWith('game-') ? g.id : `game-${g.id}`)).filter((id) => seqIds.includes(id))]));
+  const gameOptions = Array.from(new Set([...seqIds.filter((s) => s.startsWith('game-')), ...(assets.captures.games ?? []).map((g) => (g.id.startsWith('game-') ? g.id : `game-${g.id}`))]));
   const gameTitle = (id: string) => assets.captures.games?.find((g) => g.id === id || `game-${g.id}` === id)?.title ?? assets.captures.sequences?.[id]?.title ?? id.replace(/^game-/, '');
   const celebrationOptions = seqIds.filter((s) => s.includes('celebration'));
   const musicOptions = [...(assets.audio.music ?? []).map((m) => ({ file: m.file, label: `${m.title} (${secs(m.durationSec)})` })), ...assets.uploads.filter((u) => u.kind === 'music').map((u) => ({ file: u.file, label: `Your upload: ${u.name}` }))];
@@ -268,6 +268,7 @@ export const App: React.FC = () => {
                   outFrame={outFrame}
                   initialFrame={inFrame ?? 0}
                   style={{ width: '100%', height: '100%' }}
+                  numberOfSharedAudioTags={0}
                   acknowledgeRemotionLicense
                   errorFallback={({ error }) => <div className="hs-player-error">This scene could not be shown: {error.message}</div>}
                 />
@@ -281,6 +282,7 @@ export const App: React.FC = () => {
             <button className={`hs-btn small ${!sceneId ? 'on' : ''}`} data-testid="play-all" onClick={() => playScene(null)}>▶ Play all</button>
             <label className="hs-inline"><input type="checkbox" checked={loopScene} onChange={(e) => setLoopScene(e.target.checked)} /> Loop the selected scene</label>
             <span className="hs-muted">Click a scene to play just that part.</span>
+            {isFlagship && Math.abs(total - 60) > 0.001 && <span className="hs-pill bad" data-testid="strip-total">Total {secs(total)} — should be 60.0 s</span>}
           </div>
           <div className="hs-strip" data-testid="scene-strip">
             {config.scenes.map((s) => (
@@ -362,10 +364,10 @@ export const App: React.FC = () => {
             {lines.map((l, i) => {
               const len = l.durationSec > 0 ? l.durationSec : estimateLineSeconds(l.text);
               const next = lines[i + 1]?.startSec ?? total;
-              const over = l.startSec + len > next + 0.05;
+              const over = l.durationSec > 0 && l.startSec + len > next + 0.05;
               return (
                 <div key={l.id} className="hs-card">
-                  <TextField label={`Line ${i + 1}`} multiline rows={2} value={l.text} onChange={(v) => patch((d) => { d.audio.narration.lines[i].text = v; })} />
+                  <TextField label={`Line ${i + 1}`} multiline rows={Math.max(2, Math.ceil(l.text.length / 46))} value={l.text} onChange={(v) => patch((d) => { d.audio.narration.lines[i].text = v; })} />
                   <div className="hs-row wrap">
                     <NumberField label="Starts at (s)" value={l.startSec} min={0} max={600} step={0.1} onChange={(v) => patch((d) => { d.audio.narration.lines[i].startSec = v; })} compact />
                     <span className={`hs-pill ${over ? 'bad' : ''}`}>{l.durationSec > 0 ? `${secs(len)} recorded` : `≈ ${secs(len)} (estimate)`}{over ? ' · overlaps the next line' : ''}</span>
@@ -405,7 +407,7 @@ export const App: React.FC = () => {
           </Section>
 
           <Section title="Arena games & celebration" hint="Which real game clips flash by in the Arena scene (in this order), and which celebration plays after the sale.">
-            {!gameOptions.length && <div className="hs-note">No game clips have been captured yet. Run “npm run capture” to record them from HighScore.</div>}
+            {!seqIds.some((s) => s.startsWith('game-')) && <div className="hs-note">No game clips have been recorded yet, so the Arena scene plays without them. You can still choose and order the games; run “npm run capture” to record the clips.</div>}
             {config.featured.arenaGames.map((g, i) => (
               <div key={`${g}-${i}`} className="hs-row hs-order">
                 <span className="n">{i + 1}</span>
@@ -419,7 +421,7 @@ export const App: React.FC = () => {
               <Field label="Add a game">
                 <select data-testid="add-game" value="" onChange={(e) => e.target.value && patch((d) => { d.featured.arenaGames.push(e.target.value); })}>
                   <option value="">Choose…</option>
-                  {gameOptions.filter((g) => !config.featured.arenaGames.includes(g)).map((g) => <option key={g} value={g}>{gameTitle(g)}</option>)}
+                  {gameOptions.filter((g) => !config.featured.arenaGames.includes(g)).map((g) => <option key={g} value={g}>{gameTitle(g)}{seqIds.includes(g) ? '' : ' (clip not captured)'}</option>)}
                 </select>
               </Field>
             )}
