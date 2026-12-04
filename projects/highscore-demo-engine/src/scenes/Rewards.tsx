@@ -24,7 +24,8 @@ export const Rewards: React.FC<SceneProps> = ({ scene }) => {
   const k = dur / 8;
   const u = L.u;
   const scr = firstScreen('arena-vault');
-  const ask = rectOf(scr, 'ask');
+  const r1 = rectOf(scr, 'reward1');
+  const ask = { x: r1.x + r1.w - 150, y: r1.y, w: 130, h: r1.h };
   const box = S.screenBoxLow;
   const story = v.story;
 
@@ -36,12 +37,12 @@ export const Rewards: React.FC<SceneProps> = ({ scene }) => {
         box={box}
         keys={[
           { t: 0, focus: 'full' },
-          { t: 1.5 * k, focus: 'tokens', pad: 70 },
+          { t: 1.5 * k, focus: 'wallet', pad: 70 },
           { t: 3.3 * k, focus: 'rewards', pad: 40 },
           { t: 5.3 * k, focus: 'reward1', pad: 150 },
         ]}
       >
-        <Highlight screen={scr} rect="tokens" from={1.2 * k} to={2.6 * k} />
+        <Highlight screen={scr} rect="wallet" from={1.2 * k} to={2.6 * k} />
         <Highlight screen={scr} rect="reward1" from={5.0 * k} />
         <Cursor
           path={[

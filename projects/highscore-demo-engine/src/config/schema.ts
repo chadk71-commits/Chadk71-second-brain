@@ -101,6 +101,11 @@ export const videoConfigSchema = z.object({
   }),
   /** Synthetic demo story data. Invented people and figures only. */
   story: z.object({
+    premiumBefore: z.number().default(14136),
+    rivalName: z.string().default('Rowan Hale'),
+    rivalPremium: z.number().default(16990),
+    aboveName: z.string().default('Dev Marlowe'),
+    abovePremium: z.number().default(20530),
     agencyName: z.string().default('Summit Ridge Insurance'),
     employee: z.string().default('Imogen Finch'),
     saleLabel: z.string().default('Auto + Home bundle'),

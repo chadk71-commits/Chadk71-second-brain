@@ -17,12 +17,12 @@ import type { SfxCue } from './types';
 type Shot = { screen: string; label: string; focus?: string; highlight?: string; hint?: string };
 
 const SHOTS: Shot[] = [
-  { screen: 'command-center', label: 'SALES PRODUCTION', focus: 'kpis', highlight: 'kpis' },
-  { screen: 'dashboard-leaderboard', label: 'LEADERBOARDS', focus: 'leaderboard', highlight: 'leaderboard' },
-  { screen: 'goals', label: 'INDIVIDUAL & TEAM GOALS', focus: 'goals', highlight: 'goals' },
-  { screen: 'quoted-leads', label: 'CLOSE RATES & LEAD INTELLIGENCE', focus: 'closeRate', highlight: 'closeRate' },
-  { screen: 'accountability', label: 'DAILY ACCOUNTABILITY', focus: 'scorecard', highlight: 'scorecard' },
-  { screen: 'cs-leaderboard', label: 'CUSTOMER SERVICE PERFORMANCE', focus: 'leaderboard', highlight: 'leaderboard' },
+  { screen: 'command-center', label: 'SALES PRODUCTION', focus: 'tiles', highlight: 'kpis' },
+  { screen: 'dashboard-leaderboard', label: 'LEADERBOARDS', focus: 'chart', highlight: 'chart' },
+  { screen: 'goals', label: 'INDIVIDUAL & TEAM GOALS', focus: 'minimum', highlight: 'minimum' },
+  { screen: 'quoted-leads', label: 'CLOSE RATES & LEAD INTELLIGENCE', focus: 'closeRates', highlight: 'closeRates' },
+  { screen: 'accountability', label: 'DAILY ACCOUNTABILITY', focus: 'table', highlight: 'table' },
+  { screen: 'cs-leaderboard', label: 'CUSTOMER SERVICE PERFORMANCE', focus: 'table', highlight: 'table' },
 ];
 
 /** Shots that exist in the capture set; short cuts keep only as many as stay readable (~1.2 s each). */

@@ -116,16 +116,21 @@
   },
   "story": {
     "agencyName": "Summit Ridge Insurance",
-    "employee": "Imogen Finch",
+    "employee": "Pete Lawson",
     "saleLabel": "Home + Auto bundle",
-    "salePremium": 4620,
+    "salePremium": 3150,
     "saleTokens": 24,
-    "rankFrom": 2,
-    "rankTo": 1,
+    "rankFrom": 6,
+    "rankTo": 5,
     "walletFrom": 1216,
     "walletTo": 1240,
     "redeemReward": "$25 gift card",
-    "redeemPrice": 250
+    "redeemPrice": 250,
+    "premiumBefore": 14136,
+    "rivalName": "Rowan Hale",
+    "rivalPremium": 16990,
+    "aboveName": "Dev Marlowe",
+    "abovePremium": 20530
   },
   "scenes": [
     {

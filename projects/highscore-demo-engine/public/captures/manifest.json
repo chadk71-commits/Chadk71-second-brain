@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:56:10.882Z",
+ "generatedAt": "2026-12-04T06:11:22.714Z",
  "source": {
   "repo": "highscore-engagement-2.0",
   "commit": "425e5ed87f9a28b14a47f85f6801beb5ec93f3d0"
@@ -15,7 +15,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Leaderboard: premium by producer",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
@@ -30,7 +29,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -186,25 +185,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Sales by policy type",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": -283,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": -173,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -213,7 +199,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -243,25 +229,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Sales by lead source",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": -283,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": -173,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -270,7 +243,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -300,7 +273,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Quoted leads and close rates",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
@@ -320,11 +292,41 @@
      "w": 251,
      "h": 57
     },
+    "kpi1": {
+     "x": 254,
+     "y": 318,
+     "w": 400,
+     "h": 87
+    },
+    "kpi2": {
+     "x": 668,
+     "y": 318,
+     "w": 400,
+     "h": 87
+    },
+    "kpi3": {
+     "x": 1082,
+     "y": 318,
+     "w": 400,
+     "h": 87
+    },
+    "kpi4": {
+     "x": 1496,
+     "y": 318,
+     "w": 400,
+     "h": 87
+    },
     "closeRates": {
      "x": 254,
      "y": 436,
-     "w": 1632,
-     "h": 306
+     "w": 1642,
+     "h": 328
+    },
+    "rankings": {
+     "x": 254,
+     "y": 777,
+     "w": 1642,
+     "h": 436
     }
    }
   },
@@ -333,25 +335,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Goals",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -360,7 +349,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -373,55 +362,55 @@
     },
     "kpis": {
      "x": 254,
-     "y": 572,
+     "y": 394,
      "w": 1642,
      "h": 115
     },
     "kpi1": {
      "x": 254,
-     "y": 596,
+     "y": 418,
      "w": 538,
      "h": 91
     },
     "kpi2": {
      "x": 806,
-     "y": 596,
+     "y": 418,
      "w": 538,
      "h": 91
     },
     "kpi3": {
      "x": 1358,
-     "y": 596,
+     "y": 418,
      "w": 538,
      "h": 91
     },
     "minimum": {
      "x": 254,
-     "y": 701,
+     "y": 523,
      "w": 1632,
      "h": 301
     },
     "minTile1": {
      "x": 274,
-     "y": 806,
+     "y": 628,
      "w": 523,
      "h": 176
     },
     "minTile2": {
      "x": 809,
-     "y": 806,
+     "y": 628,
      "w": 523,
      "h": 176
     },
     "minTile3": {
      "x": 1343,
-     "y": 806,
+     "y": 628,
      "w": 523,
      "h": 176
     },
     "goals": {
      "x": 254,
-     "y": 1024,
+     "y": 846,
      "w": 1642,
      "h": 459
     }
@@ -432,25 +421,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Daily Accountability",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -459,7 +435,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -472,73 +448,73 @@
     },
     "stats": {
      "x": 274,
-     "y": 607,
+     "y": 429,
      "w": 1592,
      "h": 98
     },
     "stat1": {
      "x": 274,
-     "y": 607,
+     "y": 429,
      "w": 520,
      "h": 98
     },
     "stat2": {
      "x": 810,
-     "y": 607,
+     "y": 429,
      "w": 520,
      "h": 98
     },
     "stat3": {
      "x": 1346,
-     "y": 607,
+     "y": 429,
      "w": 520,
      "h": 98
     },
     "table": {
      "x": 277,
-     "y": 720,
+     "y": 542,
      "w": 1579,
      "h": 376
     },
     "row1": {
      "x": 279,
-     "y": 784,
+     "y": 606,
      "w": 1575,
      "h": 54
     },
     "row2": {
      "x": 279,
-     "y": 837,
+     "y": 659,
      "w": 1575,
      "h": 54
     },
     "row3": {
      "x": 279,
-     "y": 891,
+     "y": 713,
      "w": 1575,
      "h": 54
     },
     "row4": {
      "x": 279,
-     "y": 944,
+     "y": 766,
      "w": 1575,
      "h": 54
     },
     "row5": {
      "x": 279,
-     "y": 998,
+     "y": 820,
      "w": 1575,
      "h": 54
     },
     "row6": {
      "x": 279,
-     "y": 1051,
+     "y": 873,
      "w": 1575,
      "h": 43
     },
     "toggle": {
      "x": 274,
-     "y": 390,
+     "y": 212,
      "w": 280,
      "h": 58
     }
@@ -549,25 +525,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Customer Service leaderboard",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -576,7 +539,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -589,37 +552,37 @@
     },
     "kpi1": {
      "x": 254,
-     "y": 502,
+     "y": 324,
      "w": 317,
      "h": 109
     },
     "kpi2": {
      "x": 585,
-     "y": 502,
+     "y": 324,
      "w": 317,
      "h": 109
     },
     "kpi3": {
      "x": 916,
-     "y": 502,
+     "y": 324,
      "w": 317,
      "h": 109
     },
     "kpi4": {
      "x": 1248,
-     "y": 502,
+     "y": 324,
      "w": 317,
      "h": 109
     },
     "kpi5": {
      "x": 1579,
-     "y": 502,
+     "y": 324,
      "w": 317,
      "h": 109
     },
     "table": {
      "x": 275,
-     "y": 690,
+     "y": 512,
      "w": 1590,
      "h": 187
     }
@@ -630,7 +593,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Arena: boss battle and podium",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
@@ -645,7 +607,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -717,25 +679,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Arena: achievements",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -744,7 +693,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -757,19 +706,19 @@
     },
     "sections": {
      "x": 254,
-     "y": 352,
+     "y": 174,
      "w": 1642,
      "h": 67
     },
     "body": {
      "x": 254,
-     "y": 479,
+     "y": 301,
      "w": 1642,
      "h": 565
     },
     "card1": {
      "x": 254,
-     "y": 479,
+     "y": 301,
      "w": 1634,
      "h": 543
     }
@@ -780,25 +729,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Owner's Dashboard (Studio)",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -807,7 +743,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -820,235 +756,235 @@
     },
     "group1": {
      "x": 254,
-     "y": 352,
+     "y": 174,
      "w": 1642,
      "h": 125
     },
     "group2": {
      "x": 254,
-     "y": 507,
+     "y": 329,
      "w": 1642,
      "h": 125
     },
     "group3": {
      "x": 254,
-     "y": 662,
+     "y": 484,
      "w": 1642,
      "h": 125
     },
     "group4": {
      "x": 254,
-     "y": 817,
+     "y": 639,
      "w": 1642,
      "h": 125
     },
     "group5": {
      "x": 254,
-     "y": 972,
+     "y": 794,
      "w": 1642,
      "h": 125
     },
     "group6": {
      "x": 254,
-     "y": 1127,
+     "y": 949,
      "w": 1642,
      "h": 125
     },
     "tile1": {
      "x": 254,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile2": {
      "x": 405,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile3": {
      "x": 555,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile4": {
      "x": 706,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile5": {
      "x": 857,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile6": {
      "x": 1008,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile7": {
      "x": 1158,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile8": {
      "x": 1309,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile9": {
      "x": 1460,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile10": {
      "x": 1611,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile11": {
      "x": 1761,
-     "y": 425,
+     "y": 247,
      "w": 135,
      "h": 52
     },
     "tile12": {
      "x": 254,
-     "y": 580,
+     "y": 402,
      "w": 537,
      "h": 52
     },
     "tile13": {
      "x": 807,
-     "y": 580,
+     "y": 402,
      "w": 537,
      "h": 52
     },
     "tile14": {
      "x": 1359,
-     "y": 580,
+     "y": 402,
      "w": 537,
      "h": 52
     },
     "tile15": {
      "x": 254,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile16": {
      "x": 438,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile17": {
      "x": 622,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile18": {
      "x": 807,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile19": {
      "x": 991,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile20": {
      "x": 1175,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile21": {
      "x": 1359,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile22": {
      "x": 1544,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile23": {
      "x": 1728,
-     "y": 735,
+     "y": 557,
      "w": 168,
      "h": 52
     },
     "tile24": {
      "x": 254,
-     "y": 890,
+     "y": 712,
      "w": 316,
      "h": 52
     },
     "tile25": {
      "x": 586,
-     "y": 890,
+     "y": 712,
      "w": 316,
      "h": 52
     },
     "tile26": {
      "x": 917,
-     "y": 890,
+     "y": 712,
      "w": 316,
      "h": 52
     },
     "tile27": {
      "x": 1249,
-     "y": 890,
+     "y": 712,
      "w": 316,
      "h": 52
     },
     "tile28": {
      "x": 1580,
-     "y": 890,
+     "y": 712,
      "w": 316,
      "h": 52
     },
     "tile29": {
      "x": 254,
-     "y": 1045,
+     "y": 867,
      "w": 316,
      "h": 52
     },
     "tile30": {
      "x": 586,
-     "y": 1045,
+     "y": 867,
      "w": 316,
      "h": 52
     },
     "tile31": {
      "x": 917,
-     "y": 1045,
+     "y": 867,
      "w": 316,
      "h": 52
     },
     "tile32": {
      "x": 1249,
-     "y": 1045,
+     "y": 867,
      "w": 316,
      "h": 52
     },
     "tile33": {
      "x": 1580,
-     "y": 1045,
+     "y": 867,
      "w": 316,
      "h": 52
     }
@@ -1059,25 +995,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Game Master",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": -574,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": -464,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1086,7 +1009,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1104,25 +1027,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Game Master: game library",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": -981,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": -871,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1131,7 +1041,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1149,25 +1059,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Celebration Studio",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1176,7 +1073,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1194,25 +1091,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Academy: call scoring",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1221,7 +1105,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1239,25 +1123,12 @@
    "width": 3840,
    "height": 2160,
    "title": "TeamHR calendar",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1266,7 +1137,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1284,25 +1155,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Customer Service work items",
-   "role": "service",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1311,7 +1169,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 620,
+     "x": 624,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1329,25 +1187,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Arena: competitions",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1356,7 +1201,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 610,
+     "x": 614,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1369,37 +1214,37 @@
     },
     "sections": {
      "x": 254,
-     "y": 352,
+     "y": 174,
      "w": 1642,
      "h": 67
     },
     "body": {
      "x": 254,
-     "y": 479,
+     "y": 301,
      "w": 1642,
      "h": 4944
     },
     "card1": {
      "x": 254,
-     "y": 565,
+     "y": 387,
      "w": 1634,
      "h": 432
     },
     "card2": {
      "x": 254,
-     "y": 1033,
+     "y": 855,
      "w": 1634,
      "h": 204
     },
     "card3": {
      "x": 254,
-     "y": 1273,
+     "y": 1095,
      "w": 1634,
      "h": 204
     },
     "card4": {
      "x": 254,
-     "y": 1513,
+     "y": 1335,
      "w": 1634,
      "h": 204
     }
@@ -1410,25 +1255,12 @@
    "width": 3840,
    "height": 2160,
    "title": "HighScore Live",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1437,7 +1269,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 610,
+     "x": 614,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1450,103 +1282,103 @@
     },
     "sections": {
      "x": 254,
-     "y": 352,
+     "y": 174,
      "w": 1642,
      "h": 67
     },
     "body": {
      "x": 254,
-     "y": 479,
+     "y": 301,
      "w": 1642,
      "h": 1885
     },
     "list": {
      "x": 254,
-     "y": 508,
+     "y": 330,
      "w": 1642,
      "h": 1621
     },
     "item1": {
      "x": 254,
-     "y": 508,
+     "y": 330,
      "w": 1642,
      "h": 107
     },
     "item2": {
      "x": 254,
-     "y": 625,
+     "y": 447,
      "w": 1642,
      "h": 107
     },
     "item3": {
      "x": 254,
-     "y": 741,
+     "y": 563,
      "w": 1642,
      "h": 107
     },
     "item4": {
      "x": 254,
-     "y": 858,
+     "y": 680,
      "w": 1642,
      "h": 107
     },
     "item5": {
      "x": 254,
-     "y": 974,
+     "y": 796,
      "w": 1642,
      "h": 107
     },
     "item6": {
      "x": 254,
-     "y": 1091,
+     "y": 913,
      "w": 1642,
      "h": 107
     },
     "item7": {
      "x": 254,
-     "y": 1207,
+     "y": 1029,
      "w": 1642,
      "h": 107
     },
     "reacts1": {
      "x": 315,
-     "y": 566,
+     "y": 388,
      "w": 1566,
      "h": 36
     },
     "reacts2": {
      "x": 315,
-     "y": 682,
+     "y": 504,
      "w": 1566,
      "h": 36
     },
     "reacts3": {
      "x": 315,
-     "y": 799,
+     "y": 621,
      "w": 1566,
      "h": 36
     },
     "reacts4": {
      "x": 315,
-     "y": 915,
+     "y": 737,
      "w": 1566,
      "h": 36
     },
     "reacts5": {
      "x": 315,
-     "y": 1032,
+     "y": 854,
      "w": 1566,
      "h": 36
     },
     "reacts6": {
      "x": 315,
-     "y": 1148,
+     "y": 970,
      "w": 1566,
      "h": 36
     },
     "reacts7": {
      "x": 315,
-     "y": 1265,
+     "y": 1087,
      "w": 1566,
      "h": 36
     }
@@ -1557,25 +1389,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Reward Vault",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1584,7 +1403,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 610,
+     "x": 614,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1597,133 +1416,133 @@
     },
     "sections": {
      "x": 254,
-     "y": 352,
+     "y": 174,
      "w": 1642,
      "h": 67
     },
     "body": {
      "x": 254,
-     "y": 479,
+     "y": 301,
      "w": 1642,
      "h": 3097
     },
     "wallet": {
      "x": 271,
-     "y": 551,
+     "y": 373,
      "w": 1608,
      "h": 122
     },
     "tileSpendable": {
      "x": 271,
-     "y": 551,
+     "y": 373,
      "w": 395,
      "h": 122
     },
     "tileWaiting": {
      "x": 676,
-     "y": 551,
+     "y": 373,
      "w": 395,
      "h": 122
     },
     "tileOnHold": {
      "x": 1080,
-     "y": 551,
+     "y": 373,
      "w": 395,
      "h": 122
     },
     "tileSpent": {
      "x": 1485,
-     "y": 551,
+     "y": 373,
      "w": 395,
      "h": 122
     },
     "rewards": {
      "x": 271,
-     "y": 846,
+     "y": 668,
      "w": 1608,
      "h": 778
     },
     "dept1": {
      "x": 271,
-     "y": 846,
+     "y": 668,
      "w": 1608,
      "h": 286
     },
     "dept2": {
      "x": 271,
-     "y": 1144,
+     "y": 966,
      "w": 1608,
      "h": 152
     },
     "dept3": {
      "x": 271,
-     "y": 1308,
+     "y": 1130,
      "w": 1608,
      "h": 152
     },
     "dept4": {
      "x": 271,
-     "y": 1472,
+     "y": 1294,
      "w": 1608,
      "h": 152
     },
     "reward1": {
      "x": 271,
-     "y": 873,
+     "y": 695,
      "w": 1608,
      "h": 59
     },
     "reward2": {
      "x": 271,
-     "y": 940,
+     "y": 762,
      "w": 1608,
      "h": 59
     },
     "reward3": {
      "x": 271,
-     "y": 1007,
+     "y": 829,
      "w": 1608,
      "h": 59
     },
     "reward4": {
      "x": 271,
-     "y": 1074,
+     "y": 896,
      "w": 1608,
      "h": 58
     },
     "reward5": {
      "x": 271,
-     "y": 1171,
+     "y": 993,
      "w": 1608,
      "h": 59
     },
     "reward6": {
      "x": 271,
-     "y": 1238,
+     "y": 1060,
      "w": 1608,
      "h": 58
     },
     "reward7": {
      "x": 271,
-     "y": 1335,
+     "y": 1157,
      "w": 1608,
      "h": 59
     },
     "reward8": {
      "x": 271,
-     "y": 1402,
+     "y": 1224,
      "w": 1608,
      "h": 58
     },
     "reward9": {
      "x": 271,
-     "y": 1499,
+     "y": 1321,
      "w": 1608,
      "h": 59
     },
     "reward10": {
      "x": 271,
-     "y": 1566,
+     "y": 1388,
      "w": 1608,
      "h": 58
     }
@@ -1734,25 +1553,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Reward Vault: rewards by department",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": -636,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": -526,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -1761,7 +1567,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 610,
+     "x": 614,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1935,7 +1741,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Message Board",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
@@ -1962,7 +1767,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 638,
+     "x": 642,
      "y": 4,
      "w": 251,
      "h": 57
@@ -1974,7 +1779,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Command Center: agency dashboard",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
@@ -2001,7 +1805,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2157,25 +1961,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Incentive Manager",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -2184,7 +1975,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2202,25 +1993,12 @@
    "width": 3840,
    "height": 2160,
    "title": "Reward Vault admin",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
      "y": 0,
      "w": 1690,
      "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
     },
     "sidebar": {
      "x": 12,
@@ -2229,7 +2007,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2247,58 +2025,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Arena: monthly game",
-   "role": "producer",
-   "rects": {
-    "topbar": {
-     "x": 230,
-     "y": 0,
-     "w": 1690,
-     "h": 64
-    },
-    "announcement": {
-     "x": 254,
-     "y": 100,
-     "w": 1642,
-     "h": 96
-    },
-    "newSale": {
-     "x": 254,
-     "y": 210,
-     "w": 1642,
-     "h": 54
-    },
-    "sidebar": {
-     "x": 12,
-     "y": 12,
-     "w": 206,
-     "h": 1056
-    },
-    "logo": {
-     "x": 610,
-     "y": 4,
-     "w": 251,
-     "h": 57
-    },
-    "navActive": {
-     "x": 25,
-     "y": 287,
-     "w": 180,
-     "h": 40
-    },
-    "game": {
-     "x": 254,
-     "y": 609,
-     "w": 1642,
-     "h": 888
-    }
-   }
-  },
-  "sale-form": {
-   "file": "captures/screens/sale-form.jpg",
-   "width": 3840,
-   "height": 2160,
-   "title": "Add a sale",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
@@ -2314,6 +2040,44 @@
     },
     "logo": {
      "x": 614,
+     "y": 4,
+     "w": 251,
+     "h": 57
+    },
+    "navActive": {
+     "x": 25,
+     "y": 287,
+     "w": 180,
+     "h": 40
+    },
+    "game": {
+     "x": 254,
+     "y": 431,
+     "w": 1642,
+     "h": 888
+    }
+   }
+  },
+  "sale-form": {
+   "file": "captures/screens/sale-form.jpg",
+   "width": 3840,
+   "height": 2160,
+   "title": "Add a sale",
+   "rects": {
+    "topbar": {
+     "x": 230,
+     "y": 0,
+     "w": 1690,
+     "h": 64
+    },
+    "sidebar": {
+     "x": 12,
+     "y": 12,
+     "w": 206,
+     "h": 1056
+    },
+    "logo": {
+     "x": 642,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2349,7 +2113,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Goals: a producer against their goals",
-   "role": "owner",
    "rects": {
     "topbar": {
      "x": 230,
@@ -2364,7 +2127,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 660,
+     "x": 664,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2412,7 +2175,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Leaderboard before the new sale",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
@@ -2427,7 +2189,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 614,
+     "x": 642,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2583,7 +2345,6 @@
    "width": 3840,
    "height": 2160,
    "title": "Leaderboard after the new sale",
-   "role": "producer",
    "rects": {
     "topbar": {
      "x": 230,
@@ -2598,7 +2359,7 @@
      "h": 1056
     },
     "logo": {
-     "x": 614,
+     "x": 642,
      "y": 4,
      "w": 251,
      "h": 57
@@ -2756,7 +2517,7 @@
    "width": 1920,
    "height": 1080,
    "fps": 30,
-   "frames": 300,
+   "frames": 258,
    "title": "Legendary Protection cinematic (Celebration Studio preview)"
   },
   "office-tv": {
@@ -2774,19 +2535,12 @@
    "fps": 30,
    "frames": 150,
    "title": "Monthly game: Rise of the Closers",
-   "crop": {
-    "x": 480,
-    "y": 366,
-    "width": 960,
-    "height": 466
-   },
    "content": {
     "x": 0,
     "y": 74,
     "w": 1920,
     "h": 932
-   },
-   "game": "rise"
+   }
   },
   "sale-celebration": {
    "file": "captures/seq/sale-celebration.mp4",
@@ -2795,6 +2549,160 @@
    "fps": 30,
    "frames": 210,
    "title": "A sale is saved and the celebration plays"
+  },
+  "game-referral": {
+   "file": "captures/seq/game-referral.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Referral Frenzy",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-madness": {
+   "file": "captures/seq/game-madness.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Sales Madness",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-kart": {
+   "file": "captures/seq/game-kart.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Closer Kart",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-galactic": {
+   "file": "captures/seq/game-galactic.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Galactic Sales",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-slam": {
+   "file": "captures/seq/game-slam.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Summer Slam",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-heroes": {
+   "file": "captures/seq/game-heroes.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Agency Heroes",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-clash": {
+   "file": "captures/seq/game-clash.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Clash of the Closers",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-gridiron": {
+   "file": "captures/seq/game-gridiron.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Gridiron Challenge",
+   "content": {
+    "x": 0,
+    "y": 74,
+    "w": 1920,
+    "h": 932
+   }
+  },
+  "game-monster": {
+   "file": "captures/seq/game-monster.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Monster Mash",
+   "content": {
+    "x": 0,
+    "y": 56,
+    "w": 1920,
+    "h": 968
+   }
+  },
+  "game-treasure": {
+   "file": "captures/seq/game-treasure.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Treasure Hunters",
+   "content": {
+    "x": 0,
+    "y": 52,
+    "w": 1920,
+    "h": 976
+   }
+  },
+  "game-santa": {
+   "file": "captures/seq/game-santa.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 150,
+   "title": "Monthly game: Santa’s Sales Workshop",
+   "content": {
+    "x": 95,
+    "y": 0,
+    "w": 1731,
+    "h": 1080
+   }
   }
  },
  "games": [
@@ -2802,108 +2710,84 @@
    "id": "rise",
    "title": "Rise of the Closers",
    "month": 1,
-   "icon": "⚔️",
-   "theme": null,
-   "counts": "sale",
+   "theme": "RPG boss battle: team sales drain the Objection Dragon’s health in three phases.",
    "thumb": "games/thumbs/rise.svg"
   },
   {
    "id": "referral",
    "title": "Referral Frenzy",
    "month": 2,
-   "icon": "🤝",
-   "theme": null,
-   "counts": "referral",
+   "theme": "City building on a grid: every referral builds the next lot, growing from houses to shops, offices and towers.",
    "thumb": "games/thumbs/referral.svg"
   },
   {
    "id": "madness",
    "title": "Sales Madness",
    "month": 3,
-   "icon": "🏀",
-   "theme": null,
-   "counts": "sale",
+   "theme": "Seeded bracket: the top eight are seeded by sales and each round of the month is decided by the higher count.",
    "thumb": "games/thumbs/madness.svg"
   },
   {
    "id": "kart",
    "title": "Closer Kart",
    "month": 4,
-   "icon": "🏎️",
-   "theme": null,
-   "counts": "sale",
+   "theme": "Kart race: each sale moves a person’s kart around a three-lap oval while the team pace car laps toward the goal.",
    "thumb": "games/thumbs/kart.svg"
   },
   {
    "id": "galactic",
    "title": "Galactic Sales",
    "month": 5,
-   "icon": "🚀",
-   "theme": null,
-   "counts": "bundle",
+   "theme": "Planet-hopping map: each equal slice of the bundle goal conquers the next of six planets along the route.",
    "thumb": "games/thumbs/galactic.svg"
   },
   {
    "id": "slam",
    "title": "Summer Slam",
    "month": 6,
-   "icon": "🤼",
-   "theme": null,
-   "counts": "sale",
+   "theme": "Title ladder: each wrestler climbs rungs toward the championship belt, and the leader claims it when the team goal is reached.",
    "thumb": "games/thumbs/slam.svg"
   },
   {
    "id": "heroes",
    "title": "Agency Heroes",
    "month": 7,
-   "icon": "🦸",
-   "theme": null,
-   "counts": "service",
+   "theme": "Mission board: each service win flips the next open incident card in the city to SAVED, district by district, as the city shield charges.",
    "thumb": "games/thumbs/heroes.svg"
   },
   {
    "id": "clash",
    "title": "Clash of the Closers",
    "month": 8,
-   "icon": "🏰",
-   "theme": null,
-   "counts": "bundle",
+   "theme": "Kingdom upgrades: team bundles upgrade the central castle through five tiers while each builder stacks stones on their own tower.",
    "thumb": "games/thumbs/clash.svg"
   },
   {
    "id": "gridiron",
    "title": "Gridiron Challenge",
    "month": 9,
-   "icon": "🏈",
-   "theme": null,
-   "counts": "sale",
+   "theme": "Yards and downs: the team goal is one 100-yard drive, every sale gains yards, four downs per 10-yard set, and the goal is the touchdown.",
    "thumb": "games/thumbs/gridiron.svg"
   },
   {
    "id": "monster",
    "title": "Monster Mash",
    "month": 10,
-   "icon": "👻",
-   "theme": null,
-   "counts": "winback",
+   "theme": "Monster chain: the team goal is split into four stages, each a bigger monster with its own health bar, and every winback zaps the current one.",
    "thumb": "games/thumbs/monster.svg"
   },
   {
    "id": "treasure",
    "title": "Treasure Hunters",
    "month": 11,
-   "icon": "🏴‍☠️",
-   "theme": null,
-   "counts": "referral",
+   "theme": "Treasure map voyage: referrals sail the ship along a dotted route, clearing fog and opening a dig site every fifth of the way to the X.",
    "thumb": "games/thumbs/treasure.svg"
   },
   {
    "id": "santa",
    "title": "Santa’s Sales Workshop",
    "month": 12,
-   "icon": "🎅",
-   "theme": null,
-   "counts": "review",
+   "theme": "Team production line: each review request sent is a gift built, wrapped and rolled down the belt until the sleigh is full.",
    "thumb": "games/thumbs/santa.svg"
   }
  ]

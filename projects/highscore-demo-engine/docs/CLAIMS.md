@@ -21,7 +21,7 @@ what the flagship trailer shows and the evidence for it. Feature status is taken
 | Incentive rules | Incentive Manager | real capture |
 | Training | Academy call scoring | real capture |
 | Team messaging | Message Board | real capture |
-| Owner controls | Owner dashboard, Game Master, Celebration Studio | real capture |
+| Owner controls | Game Master, Celebration Studio | real capture |
 
 ## Deliberately left out
 
@@ -31,6 +31,8 @@ what the flagship trailer shows and the evidence for it. Feature status is taken
 | Business-intelligence dashboards beyond those above | Not built yet. Same gate. |
 | Closer Kart "Turbo" / "Racer" candidate games | Third-party generated art whose licence terms are not recorded. |
 | Arena "Play Mode" | Switched off in the product. |
+| Owner's Dashboard screen | Its Vendors group shows what look like real lead-vendor brand names; kept out of every video. |
+| "Summer Slam" and "Sales Madness" games, wrestling celebration pack | Captured, but their names echo well-known event brands, so they are not featured by default. Your call. |
 
 When one of these ships: change its status to `live` in `src/config/modules.ts`, capture it, add it to a config.
 

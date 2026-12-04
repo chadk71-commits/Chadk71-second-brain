@@ -15,7 +15,7 @@ export const Captions: React.FC<{ config: VideoConfig }> = ({ config }) => {
   const t = frame / FPS;
   const cue = captionCues(config).find((c) => t >= c.from && t < c.to);
   if (!cue) return null;
-  const fs = L.pick(34, 42, 34) * L.u;
+  const fs = L.pick(30, 42, 32) * L.u;
   const appear = Math.min(1, (t - cue.from) / 0.1);
   return (
     <div style={{ position: 'absolute', left: 0, right: 0, top: S.caption.y - fs, display: 'flex', justifyContent: 'center', pointerEvents: 'none', zIndex: 100 }}>

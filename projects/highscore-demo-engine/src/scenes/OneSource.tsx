@@ -45,13 +45,13 @@ export const OneSource: React.FC<SceneProps> = ({ scene }) => {
           drift={0.006}
           keys={[
             { t: 3.4 * k, focus: 'full' },
-            { t: 4.7 * k, focus: 'nav', pad: 60, zoom: L.pick(0.62, 1, 1) },
-            { t: 5.9 * k, focus: 'kpis', pad: 70 },
+            { t: 4.7 * k, focus: 'sidebar', pad: 60, zoom: L.pick(0.62, 1, 1) },
+            { t: 5.9 * k, focus: 'tiles', pad: 70 },
             { t: 7.2 * k, focus: 'chart', pad: 50 },
           ]}
         >
-          <Highlight screen={scr} rect="nav" from={4.5 * k} to={5.6 * k} label="CENTRAL NAVIGATION" labelSide="bottom" />
-          <Highlight screen={scr} rect="kpis" from={5.8 * k} to={7.0 * k} label="AGENCY PERFORMANCE" />
+          <Highlight screen={scr} rect="sidebar" from={4.5 * k} to={5.6 * k} label="CENTRAL NAVIGATION" labelSide="bottom" />
+          <Highlight screen={scr} rect="tiles" from={5.8 * k} to={7.0 * k} label="AGENCY PERFORMANCE" />
           <Highlight screen={scr} rect="chart" from={7.15 * k} label="BUSINESS REPORTING" />
         </ScreenCamera>
       </AbsoluteFill>

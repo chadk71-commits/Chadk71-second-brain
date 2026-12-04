@@ -14,12 +14,12 @@ export const stage = (L: Layout) => {
     { x: 54 * u, y: 300 * u, w: W - 108 * u, h: 610 * u },
   );
   /** Screen box when a headline sits above it in landscape. */
-  const screenBoxLow: Box = L.pick({ x: 210 * u, y: 200 * u, w: W - 420 * u, h: H - 290 * u }, screenBox, screenBox);
+  const screenBoxLow: Box = L.pick({ x: 210 * u, y: 200 * u, w: W - 420 * u, h: H - 322 * u }, screenBox, screenBox);
   /** Headline anchor (centre point of the headline block). */
   const headline = L.pick({ x: W / 2, y: 104 * u }, { x: W / 2, y: 390 * u }, { x: W / 2, y: 150 * u });
   /** Lower-left plate position (landscape) or the same headline slot elsewhere. */
-  const plate = L.pick({ x: 96 * u, y: H - 250 * u }, { x: 54 * u, y: 270 * u }, { x: 54 * u, y: 70 * u });
+  const plate = L.pick({ x: 96 * u, y: H - 330 * u }, { x: 54 * u, y: 270 * u }, { x: 54 * u, y: 70 * u });
   /** Caption baseline centre. */
-  const caption = L.pick({ x: W / 2, y: H - 70 * u }, { x: W / 2, y: H - 360 * u }, { x: W / 2, y: H - 70 * u });
+  const caption = L.pick({ x: W / 2, y: H - 46 * u }, { x: W / 2, y: H - 360 * u }, { x: W / 2, y: H - 96 * u });
   return { screenBox, screenBoxLow, headline, plate, caption };
 };

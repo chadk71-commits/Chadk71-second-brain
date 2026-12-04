@@ -17,7 +17,7 @@ export type ModuleDef = {
 };
 
 export const MODULES: ModuleDef[] = [
-  { id: 'studio', label: 'Studio Controls', blurb: 'Game Master, celebrations and rules', screen: 'owner-dashboard', pillar: 'Operational Excellence', status: 'live' },
+  { id: 'studio', label: 'Studio Controls', blurb: 'Game Master, celebrations and rules', screen: 'game-master', pillar: 'Operational Excellence', status: 'live' },
   { id: 'incentives', label: 'Incentive Manager', blurb: 'Owner-set rules, caps and budget', screen: 'incentive-manager', pillar: 'Reward What Drives Results', status: 'live' },
   { id: 'service', label: 'Customer Service', blurb: 'Work items and service wins', screen: 'cs-workitems', pillar: 'Operational Excellence', status: 'live' },
   { id: 'academy', label: 'Academy', blurb: 'Call scoring and coaching', screen: 'academy-callscoring', pillar: 'One Connected Team', status: 'live' },

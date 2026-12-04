@@ -57,19 +57,16 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
   // --- rank card
   const swap = ramp(t, b.rank + 0.45 * k, b.rank + 0.95 * k, easeInOut);
   const rowH = 96 * u;
-  const before = story.rankFrom - 1;
-  const after = story.rankTo - 1;
-  const others = ['Tessa Brooks', 'Calvin Roe', 'Dev Marlowe'];
-  const otherPrem = [26385, 22645, 19410];
-  const heroFrom = 30575 - story.salePremium;
+  // Three rows around the move: the row above (when there is one), the teammate being passed, and the hero.
+  const hasAbove = story.rankTo > 1;
+  const rankBase = hasAbove ? story.rankTo - 2 : 0;
+  const heroFrom = story.premiumBefore;
   const rows = [
-    { name: story.employee, hero: true, from: before, to: after },
-    ...others.slice(0, 2).map((name, i) => {
-      const slotBefore = i >= before ? i + 1 : i;
-      const slotAfter = i >= after ? i + 1 : i;
-      return { name, hero: false, from: slotBefore, to: slotAfter, prem: otherPrem[i] };
-    }),
+    { name: story.aboveName, hero: false, from: hasAbove ? 0 : 2, to: hasAbove ? 0 : 2, prem: hasAbove ? story.abovePremium : Math.min(story.abovePremium, story.rivalPremium - 1800) },
+    { name: story.rivalName, hero: false, from: hasAbove ? 1 : 0, to: hasAbove ? 2 : 1, prem: story.rivalPremium },
+    { name: story.employee, hero: true, from: hasAbove ? 2 : 1, to: hasAbove ? 1 : 0 },
   ];
+
 
   return (
     <AbsoluteFill style={{ background: c.deep }}>
@@ -101,7 +98,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
 
       {/* B — production updates, tokens earned */}
       <Section from={b.prod} to={b.rank}>
-        <ScreenCamera screen={prodScreen} box={box} keys={[{ t: b.prod, focus: 'kpis', pad: 90 }, { t: b.prod + 1.2 * k, focus: 'kpiPremium', pad: 150 }]}>
+        <ScreenCamera screen={prodScreen} box={box} keys={[{ t: b.prod, focus: 'tiles', pad: 90 }, { t: b.prod + 1.2 * k, focus: 'kpiPremium', pad: 150 }]}>
           <Highlight screen={prodScreen} rect="kpiPremium" from={b.prod + 0.2 * k} />
         </ScreenCamera>
         <div style={{ position: 'absolute', left: 0, width, top: L.pick(height * 0.6, height * 0.66, height * 0.62), display: 'flex', justifyContent: 'center', gap: 36 * u, flexWrap: 'wrap' }}>
@@ -133,7 +130,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
                 const prem = r.hero ? heroFrom + story.salePremium * ramp(t, b.rank + 0.2 * k, b.rank + 0.9 * k, easeOut) : (r as { prem: number }).prem;
                 return (
                   <div key={r.name} style={{ position: 'absolute', left: 0, right: 0, top: slot * rowH, height: rowH - 14 * u, display: 'flex', alignItems: 'center', gap: 18 * u, padding: `0 ${20 * u}px`, background: r.hero ? APP.gold : '#fff', border: `${5 * u}px solid ${APP.outline}`, borderRadius: 14 * u, boxShadow: r.hero ? `${8 * u}px ${8 * u}px 0 ${APP.outline}` : `${4 * u}px ${4 * u}px 0 ${APP.outline}`, zIndex: r.hero ? 2 : 1, transform: r.hero ? `scale(${1 + 0.06 * Math.sin(swap * Math.PI)})` : undefined, fontSize: 34 * u, fontWeight: 800 }}>
-                    <span style={{ width: 54 * u, fontWeight: 900 }}>#{Math.round(slot) + 1}</span>
+                    <span style={{ width: 54 * u, fontWeight: 900 }}>#{Math.round(slot) + 1 + rankBase}</span>
                     <span style={{ flex: 1, whiteSpace: 'nowrap' }}>{r.name}</span>
                     <span>{fmtMoney(prem)}</span>
                   </div>
@@ -205,8 +202,8 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
 
       {/* F — teammates react on HighScore Live */}
       <Section from={b.live} to={b.end}>
-        <ScreenCamera screen={liveScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1020 * u, h: 860 * u }, box, box)} keys={[{ t: b.live, focus: 'feed', pad: 50 }]} drift={0.012}>
-          <Highlight screen={liveScreen} rect="firstWin" from={b.live + 0.3 * k} label="HIGHSCORE LIVE" />
+        <ScreenCamera screen={liveScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1020 * u, h: 860 * u }, box, box)} keys={[{ t: b.live, focus: 'list', pad: 50 }]} drift={0.012}>
+          <Highlight screen={liveScreen} rect="item1" from={b.live + 0.3 * k} label="HIGHSCORE LIVE" />
         </ScreenCamera>
         {['👏', '🔥', '🎉', '💪', '🏆', '👏', '🔥', '🎉', '🏆', '💪', '🎉', '👏'].map((e, i) => {
           const at = b.live + 0.3 * k + i * 0.14 * k;
