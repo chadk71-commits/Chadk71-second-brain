@@ -35,8 +35,8 @@
     "music": {
       "enabled": true,
       "file": "audio/music/anthem-15.mp3",
-      "volume": 0.8,
-      "duckTo": 0.42
+      "volume": 0.55,
+      "duckTo": 0.4
     },
     "narration": {
       "enabled": true,
@@ -67,7 +67,7 @@
     },
     "sfx": {
       "enabled": true,
-      "volume": 0.7
+      "volume": 0.5
     },
     "captions": {
       "enabled": true

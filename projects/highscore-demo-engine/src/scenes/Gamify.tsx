@@ -194,7 +194,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
         <ParticleBurst at={b.cele + 0.8 * k} x={0.82} y={0.7} count={60} power={1.0} life={2.0} seed="c3" />
         <div style={{ position: 'absolute', left: 0, width, bottom: L.pick(90 * u, L.safe.bottom + 110 * u, 120 * u), display: 'flex', justifyContent: 'center' }}>
           <Chip at={b.cele + 0.5 * k} bg="#fff" size={L.pick(40, 38, 34)} rotate={-1.5}>
-            <Trophy size={L.pick(46, 44, 40) * u} /> {story.employee.toUpperCase()} · {story.saleLabel.toUpperCase()}
+            <Trophy size={L.pick(46, 44, 40) * u} /> {story.employee.toUpperCase()} · EVERY WIN CELEBRATED
           </Chip>
         </div>
         <Flash at={b.cele} dur={0.5} strength={1} color={c.gold} />
