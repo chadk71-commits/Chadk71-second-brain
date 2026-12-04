@@ -26,12 +26,12 @@ export const OneSource: React.FC<SceneProps> = ({ scene }) => {
   const badgeP = pop(frame, fps, 0.12 * k, 9, 160);
   const plateP = ramp(t, 0.42 * k, 0.9 * k, overshoot);
   const tagP = ramp(t, 0.8 * k, 1.25 * k, overshoot);
-  const leave = ramp(t, 2.55 * k, 3.25 * k, easeInOut);
+  const leave = ramp(t, 2.0 * k, 2.6 * k, easeInOut);
   const logoSize = L.pick(46, 30, 30) * L.u;
   const sh = shake(t, 0.2 * k, 16, 0.4);
 
   // --- product
-  const rise = ramp(t, 2.7 * k, 3.5 * k);
+  const rise = ramp(t, 2.1 * k, 2.9 * k);
   const box = L.pick(S.screenBox, S.screenBox, S.screenBox);
 
   return (
@@ -44,20 +44,20 @@ export const OneSource: React.FC<SceneProps> = ({ scene }) => {
           box={box}
           drift={0.006}
           keys={[
-            { t: 3.4 * k, focus: 'full' },
-            { t: 4.7 * k, focus: 'sidebar', pad: 60, zoom: L.pick(0.62, 1, 1) },
-            { t: 5.9 * k, focus: 'tiles', pad: 70 },
-            { t: 7.2 * k, focus: 'chart', pad: 50 },
+            { t: 3.0 * k, focus: 'full' },
+            { t: 4.2 * k, focus: 'kpiPremium', pad: 150 },
+            { t: 4.9 * k, focus: 'kpiPremium', pad: 150 },
+            { t: 6.1 * k, focus: 'kpiItems', pad: 150 },
+            { t: 7.5 * k, focus: 'bar2', pad: 210 },
           ]}
         >
-          <Highlight screen={scr} rect="sidebar" from={4.5 * k} to={5.6 * k} label="CENTRAL NAVIGATION" labelSide="bottom" />
-          <Highlight screen={scr} rect="tiles" from={5.8 * k} to={7.0 * k} label="AGENCY PERFORMANCE" />
-          <Highlight screen={scr} rect="chart" from={7.15 * k} label="BUSINESS REPORTING" />
+          <Highlight screen={scr} rect="tiles" from={4.2 * k} to={5.9 * k} label="AGENCY PERFORMANCE" />
+          <Highlight screen={scr} rect="chart" from={6.6 * k} label="BUSINESS REPORTING" />
         </ScreenCamera>
       </AbsoluteFill>
 
       {/* logo */}
-      <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', transform: `translate(${sh.x}px, ${sh.y - leave * height * 0.75}px) scale(${interpolate(leave, [0, 1], [1, 0.55])})`, opacity: 1 - ramp(t, 3.0 * k, 3.25 * k) }}>
+      <AbsoluteFill style={{ alignItems: 'center', justifyContent: 'center', transform: `translate(${sh.x}px, ${sh.y - leave * height * 0.75}px) scale(${interpolate(leave, [0, 1], [1, 0.55])})`, opacity: 1 - ramp(t, 2.4 * k, 2.6 * k) }}>
         <Shockwave at={0.2 * k} x={0.5} y={0.5} color="#ffffff" />
         <HighScoreLogo
           size={logoSize}

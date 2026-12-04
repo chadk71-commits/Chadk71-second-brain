@@ -37,9 +37,9 @@ export const Rewards: React.FC<SceneProps> = ({ scene }) => {
         box={box}
         keys={[
           { t: 0, focus: 'full' },
-          { t: 1.5 * k, focus: 'wallet', pad: 70 },
-          { t: 3.3 * k, focus: 'rewards', pad: 40 },
-          { t: 5.3 * k, focus: 'reward1', pad: 150 },
+          { t: 1.5 * k, focus: 'tileSpendable', pad: 110 },
+          { t: 3.4 * k, focus: { x: r1.x - 30, y: r1.y - 120, w: 800, h: 380 } },
+          { t: 5.3 * k, focus: { x: ask.x - 700, y: ask.y - 130, w: 860, h: ask.h + 260 } },
         ]}
       >
         <Highlight screen={scr} rect="wallet" from={1.2 * k} to={2.6 * k} />

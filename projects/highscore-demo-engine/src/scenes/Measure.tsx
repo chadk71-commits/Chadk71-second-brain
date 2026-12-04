@@ -14,19 +14,19 @@ import type { SfxCue } from './types';
  * Scene 3 — Measure What Matters. A fast tour of the real measurement screens. Each shot slides
  * in, the camera pushes to the figure that matters, a label names it, and the next shot takes over.
  */
-type Shot = { screen: string; label: string; focus?: string; highlight?: string; hint?: string };
+type Shot = { screen: string; label: string; focus?: string; highlight?: string; hint?: string; zoom?: number };
 
 const SHOTS: Shot[] = [
-  { screen: 'command-center', label: 'SALES PRODUCTION', focus: 'tiles', highlight: 'kpis' },
+  { screen: 'command-center', label: 'SALES PRODUCTION', focus: 'kpiPremium', highlight: 'kpiPremium', zoom: 0.42 },
   { screen: 'dashboard-leaderboard', label: 'LEADERBOARDS', focus: 'chart', highlight: 'chart' },
   { screen: 'goals', label: 'INDIVIDUAL & TEAM GOALS', focus: 'minimum', highlight: 'minimum' },
-  { screen: 'quoted-leads', label: 'CLOSE RATES & LEAD INTELLIGENCE', focus: 'closeRates', highlight: 'closeRates' },
   { screen: 'accountability', label: 'DAILY ACCOUNTABILITY', focus: 'table', highlight: 'table' },
+  { screen: 'quoted-leads', label: 'CLOSE RATES & LEAD INTELLIGENCE', focus: 'closeRates', highlight: 'closeRates' },
   { screen: 'cs-leaderboard', label: 'CUSTOMER SERVICE PERFORMANCE', focus: 'table', highlight: 'table' },
 ];
 
-/** Shots that exist in the capture set; short cuts keep only as many as stay readable (~1.2 s each). */
-export const measureShots = (dur = 99) => SHOTS.filter((s) => !!getScreen(s.screen)).slice(0, Math.max(1, Math.floor((dur - 0.4) / 1.15)));
+/** Shots that exist in the capture set; each shot gets about 2 s so the viewer can read it. */
+export const measureShots = (dur = 99) => SHOTS.filter((s) => !!getScreen(s.screen)).slice(0, Math.max(1, Math.floor((dur - 0.4) / 2.0)));
 
 export const Measure: React.FC<SceneProps> = ({ scene }) => {
   const { t, dur, width } = useT();
@@ -45,18 +45,18 @@ export const Measure: React.FC<SceneProps> = ({ scene }) => {
         const start = lead + i * each;
         const end = start + each;
         if (t < start - 0.05 || t > end + 0.35) return null;
-        const inP = ramp(t, start, start + 0.38, easeOut);
+        const inP = ramp(t, start, start + 0.5, easeOut);
         const outP = i === shots.length - 1 ? 0 : ramp(t, end, end + 0.32, easeIn);
         const rects = getScreen(shot.screen)?.rects ?? {};
         const hasFocus = !!shot.focus && !!rects[shot.focus];
         const keys: CamKey[] = [
-          { t: start, focus: 'full' },
-          { t: start + Math.min(1.05, each * 0.72), focus: hasFocus ? shot.focus : 'full', pad: 60, zoom: hasFocus ? 1 : 1.12 },
+          { t: start, focus: 'full', zoom: 1.12 },
+          { t: start + each * 0.72, focus: hasFocus ? shot.focus : 'full', pad: 10, zoom: hasFocus ? (shot.zoom ?? 1.45) : 1.5 },
         ];
         return (
           <AbsoluteFill key={shot.screen} style={{ transform: `translateX(${(1 - inP) * width * 0.9 - outP * width * 0.95}px) rotate(${(1 - inP) * 4 - outP * 4}deg)`, opacity: inP > 0 ? 1 : 0, zIndex: i }}>
             <ScreenCamera screen={shot.screen} box={box} keys={keys}>
-              {hasFocus && shot.highlight && <Highlight screen={shot.screen} rect={shot.highlight} from={start + Math.min(0.75, each * 0.5)} />}
+              {hasFocus && shot.highlight && <Highlight screen={shot.screen} rect={shot.highlight} from={start + each * 0.55} />}
             </ScreenCamera>
             <div style={{ position: 'absolute', left: box.x + 26 * L.u, top: box.y + box.h - 30 * L.u, zIndex: 5 }}>
               <Chip at={start + 0.22} bg={APP.gold} size={L.pick(34, 36, 32)} rotate={-2}>

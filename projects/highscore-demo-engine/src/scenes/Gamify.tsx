@@ -48,7 +48,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
   const arenaScreen = firstScreen('arena-overview');
   const liveScreen = firstScreen('arena-live');
   const saveRect = rectOf(saleScreen, 'save');
-  const clips = v.featured.arenaGames.filter((id) => !!sequence(id));
+  const clips = v.featured.arenaGames.filter((id) => !!sequence(id)).slice(0, Math.max(1, Math.floor((b.cele - b.games) / 1.2)));
   const cutLen = (b.cele - b.games) / Math.max(1, clips.length);
   const celeId = sequence(v.featured.celebration) ? v.featured.celebration : sequence('sale-celebration') ? 'sale-celebration' : '';
   const sh = shake(t, b.cele, 26, 0.6);
@@ -80,7 +80,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
           box={box}
           keys={[
             { t: 0, focus: 'form', pad: 40 },
-            { t: 1.0 * k, focus: 'save', pad: 260 },
+            { t: 1.2 * k, focus: 'save', pad: 170 },
           ]}
         >
           <Cursor
@@ -98,7 +98,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
 
       {/* B — production updates, tokens earned */}
       <Section from={b.prod} to={b.rank}>
-        <ScreenCamera screen={prodScreen} box={box} keys={[{ t: b.prod, focus: 'tiles', pad: 90 }, { t: b.prod + 1.2 * k, focus: 'kpiPremium', pad: 150 }]}>
+        <ScreenCamera screen={prodScreen} box={box} keys={[{ t: b.prod, focus: 'tiles', pad: 90 }, { t: b.prod + 1.2 * k, focus: 'kpiPremium', pad: 70 }]}>
           <Highlight screen={prodScreen} rect="kpiPremium" from={b.prod + 0.2 * k} />
         </ScreenCamera>
         <div style={{ position: 'absolute', left: 0, width, top: L.pick(height * 0.6, height * 0.66, height * 0.62), display: 'flex', justifyContent: 'center', gap: 36 * u, flexWrap: 'wrap' }}>
@@ -118,7 +118,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
 
       {/* C — leaderboard moves, monthly competition advances */}
       <Section from={b.rank} to={b.games}>
-        <ScreenCamera screen={arenaScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1040 * u, h: 860 * u }, { ...box, h: box.h * 0.56 }, { ...box, h: box.h * 0.5 })} keys={[{ t: b.rank, focus: 'boss', pad: 120 }]}>
+        <ScreenCamera screen={arenaScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1040 * u, h: 860 * u }, { ...box, h: box.h * 0.56 }, { ...box, h: box.h * 0.5 })} keys={[{ t: b.rank, focus: 'boss', pad: 20, zoom: 1.3 }]} drift={0.02}>
           <Highlight screen={arenaScreen} rect="boss" from={b.rank + 0.75 * k} label="MONTHLY COMPETITION ADVANCES" labelSide="bottom" />
         </ScreenCamera>
         <div style={{ position: 'absolute', left: L.pick(1190 * u, 70 * u, 70 * u), top: L.pick(190 * u, box.y + box.h * 0.6, box.y + box.h * 0.56), width: L.pick(640 * u, width - 140 * u, width - 140 * u), transform: `scale(${pop(frame, fps, b.rank + 0.05, 13, 180)})`, transformOrigin: '50% 0' }}>
@@ -202,7 +202,7 @@ export const Gamify: React.FC<SceneProps> = ({ scene }) => {
 
       {/* F — teammates react on HighScore Live */}
       <Section from={b.live} to={b.end}>
-        <ScreenCamera screen={liveScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1020 * u, h: 860 * u }, box, box)} keys={[{ t: b.live, focus: 'list', pad: 50 }]} drift={0.012}>
+        <ScreenCamera screen={liveScreen} box={L.pick({ x: 90 * u, y: 110 * u, w: 1020 * u, h: 860 * u }, box, box)} keys={[{ t: b.live, focus: { x: 236, y: 290, w: 860, h: 620 } }, { t: b.live + 1.7 * k, focus: { x: 236, y: 300, w: 600, h: 330 } }]}>
           <Highlight screen={liveScreen} rect="item1" from={b.live + 0.3 * k} label="HIGHSCORE LIVE" />
         </ScreenCamera>
         {['👏', '🔥', '🎉', '💪', '🏆', '👏', '🔥', '🎉', '🏆', '💪', '🎉', '👏'].map((e, i) => {
@@ -266,6 +266,7 @@ export const gamifySfx = (dur: number, clipCount = 5): SfxCue[] => {
     { at: b.live + 0.9 * k, id: 'pop', volume: 0.5 },
     { at: b.live + 1.2 * k, id: 'sparkle', volume: 0.5 },
   ];
+  clipCount = Math.min(clipCount, Math.max(1, Math.floor((b.cele - b.games) / 1.2)));
   const cutLen = (b.cele - b.games) / Math.max(1, clipCount);
   for (let i = 0; i < clipCount; i += 1) cues.push({ at: b.games + i * cutLen, id: i % 2 ? 'impact-bright' : 'whoosh-short', volume: 0.6 });
   return cues;

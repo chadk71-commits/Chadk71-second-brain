@@ -27,7 +27,7 @@ export const Operations: React.FC<SceneProps> = ({ scene }) => {
   const k = dur / 10;
   const mods = operationsModules(v.featured.modules);
   const cols = L.pick(4, 2, 3);
-  const wallEnd = 3.7 * k;
+  const wallEnd = 2.7 * k;
   const featured = mods.slice(0, 3);
   const each = (dur - wallEnd - 0.1) / Math.max(1, featured.length);
   const tileW = L.pick(520, 470, 320) * u;
@@ -51,7 +51,7 @@ export const Operations: React.FC<SceneProps> = ({ scene }) => {
             {mods.map((m, i) => {
               const col = i % cols;
               const row = Math.floor(i / cols);
-              const p = pop(frame, fps, 0.1 + i * 0.16 * k, 13, 150);
+              const p = pop(frame, fps, 0.1 + i * 0.11 * k, 13, 150);
               const cap = getScreen(m.screen)!;
               return (
                 <div key={m.id} style={{ position: 'absolute', left: col * (tileW + gap), top: row * (tileH + gap), width: tileW, height: tileH, transform: `translateZ(${(1 - p) * -600}px) scale(${0.6 + 0.4 * p})`, opacity: Math.min(1, p * 1.5) }}>
@@ -76,7 +76,7 @@ export const Operations: React.FC<SceneProps> = ({ scene }) => {
         const box = S.screenBoxLow;
         return (
           <AbsoluteFill key={m.id} style={{ transform: `scale(${interpolate(inP, [0, 1], [0.55, 1]) + outP * 0.25}) translateY(${(1 - inP) * 120 * u}px)`, opacity: inP * (1 - outP), zIndex: 3 + i }}>
-            <ScreenCamera screen={m.screen} box={box} keys={[{ t: start, focus: 'full' }, { t: start + each * 0.8, focus: 'focus', pad: 80, zoom: getScreen(m.screen)?.rects?.focus ? 1 : 1.14 }]} />
+            <ScreenCamera screen={m.screen} box={box} keys={[{ t: start + 0.3, focus: 'full' }, { t: start + each * 0.85, focus: getScreen(m.screen)?.rects?.focus ? 'focus' : { x: 250, y: 170, w: 840, h: 430 }, pad: 0 }]} />
             <div style={{ position: 'absolute', left: box.x + 26 * u, top: box.y + box.h - 34 * u, display: 'flex', gap: 18 * u, alignItems: 'center', flexWrap: 'wrap' }}>
               <Chip at={start + 0.2} bg={APP.gold} size={L.pick(36, 36, 32)}>
                 {m.label.toUpperCase()}
@@ -96,7 +96,7 @@ export const Operations: React.FC<SceneProps> = ({ scene }) => {
         const y1 = L.pick(34 * u, y0, y0);
         return (
           <div style={{ position: 'absolute', left: 0, width, top: y0 + (y1 - y0) * dock, display: 'flex', justifyContent: 'center', zIndex: 20, transform: `scale(${L.isLandscape ? 1 - dock * 0.42 : 1})`, transformOrigin: '50% 0%' }}>
-            <Headline lines={scene.text} at={[0.9 * k, 2.0 * k]} plate accentLines={[1]} size={L.pick(110, 76, 68)} />
+            <Headline lines={scene.text} at={[0.6 * k, 1.4 * k]} plate accentLines={[1]} size={L.pick(110, 76, 68)} />
           </div>
         );
       })()}
@@ -106,10 +106,10 @@ export const Operations: React.FC<SceneProps> = ({ scene }) => {
 
 export const operationsSfx = (dur: number, moduleCount = 8): SfxCue[] => {
   const k = dur / 10;
-  const wallEnd = 3.7 * k;
+  const wallEnd = 2.7 * k;
   const each = (dur - wallEnd - 0.1) / 3;
   const cues: SfxCue[] = [{ at: 0.0, id: 'whoosh-long', volume: 0.6 }];
-  for (let i = 0; i < moduleCount; i += 1) cues.push({ at: 0.1 + i * 0.16 * k, id: 'tick', volume: 0.45 });
+  for (let i = 0; i < moduleCount; i += 1) cues.push({ at: 0.1 + i * 0.11 * k, id: 'tick', volume: 0.45 });
   cues.push({ at: 0.9 * k, id: 'stamp', volume: 0.75 }, { at: 2.0 * k, id: 'stamp', volume: 0.8 });
   for (let i = 0; i < 3; i += 1) cues.push({ at: wallEnd + i * each, id: 'whoosh-short', volume: 0.6 }, { at: wallEnd + i * each + 0.2, id: 'pop', volume: 0.5 });
   cues.push({ at: dur - 2.0, id: 'riser-2s', volume: 0.7 });
